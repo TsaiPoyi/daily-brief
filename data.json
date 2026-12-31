@@ -1,56 +1,44 @@
 {
  "date": "2026-12-31",
- "updated": "2026-12-31 01:44",
+ "updated": "2026-12-31 10:31",
  "top": [
   {
-   "text": "專家爆料川普稱中共若侵台，美國因距離太遠無能為力",
-   "detail": "相關言論引發各方關注，賴清德表示台海和平直接關係全球安全。",
-   "links": [
-    {
-     "src": "udn",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11bUpPejRKY3ZFNkVwU01Ud0tOTWxJVG1WUkdveW0zdzJ1SWdRREJ6US1iUnp5cHV5SHZUTXhnaTFsU0lQam5lTFhyQmxTUjR10gFWQVVfeXFMTjFGVU5LVjZZRm85X1VzN1V1QlB2dng5ZWZWdy1Ha0hPVGlZU1lnbUVBSXh1ZVN1RDFfNm1LTFYzM2RIRW9kUmhkTjNwanl1LTNhNFZIVXc?oc=5"
-    },
-    {
-     "src": "The Taiwan Times",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaUFnRTVEVTFmbzdFRVVWLU5rZi1uOFk0Wm44WmZ3WDhZdG4teGpOSy1MNGxwWjFsLVZVbjZfQ1dzYmhTSmg1cW5DMG5sSk9mdjhMS3lyOG9kbVZCU0l1NFRDc0JVX3k3aDNLTzFSQkxyZG9SeHFzVS1QSXA5TnpKSEc0WkNwSGh0YnNOdUtnSEJuWGJsNU8xNWxnNHc?oc=5"
-    }
-   ]
-  },
-  {
-   "text": "台法首次攜手合作人道援烏，聚焦能源領域估240萬人受惠",
-   "detail": "台灣與法國展開首次人道援助合作，針對能源領域提供支持。",
+   "text": "川普簽署豪豬法案加速對台軍售",
+   "detail": "法案旨在加快對台灣的軍售審查與交付流程。",
    "links": [
     {
      "src": "中央社-政治",
-     "url": "https://www.cna.com.tw/news/aipl/202612300315.aspx"
+     "url": "https://www.cna.com.tw/news/aipl/202612310016.aspx"
     }
    ]
   },
   {
-   "text": "雙北首長將列席行政院會，向中央爭取399公車月票經費",
-   "detail": "蔣萬安將攜李四川出席行政院會，向院長卓榮泰爭取交通補助。",
+   "text": "美媒估台灣晶片若斷供美GDP減6.6%",
+   "detail": "報導指出台灣晶片若停止供應，將對美國經濟造成重大打擊。",
    "links": [
     {
-     "src": "FTNN 新聞網",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiYVY0ZWtBakFKVUlQQVJVNHZvTF90WW56RS1XbTktOHFSd3phN0xTdEN2eTYtTkt2MzFGemJUU2VVbDhNM3ZneUNOYw?oc=5"
-    },
-    {
-     "src": "udn",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QR0Nsdi1qeGRYSnQ1Q2Q1Rkc2M1Q4MUdBUldkTVlxOU9feE1DR1NockJScVN3c2UzMTNKcXUwamxWS3dRbjktRGQ1ZWx4bWZu?oc=5"
+     "src": "中央社-國際",
+     "url": "https://www.cna.com.tw/news/aopl/202612310031.aspx"
     }
    ]
   },
   {
-   "text": "立院審假釋門檻修法，朝野對是否召開公聽會難達共識",
-   "detail": "綠營主張開公聽會審慎討論，藍白陣營則主張直接進入審查。",
+   "text": "烏俄第二次48小時停火協議正式生效",
+   "detail": "烏克蘭與俄羅斯之間新一輪的雙邊停火協議已開始執行。",
+   "links": [
+    {
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "text": "卓榮泰定明年行人死亡降三成目標",
+   "detail": "卓榮泰主持中央道安會報，宣示改善交通安全決心。",
    "links": [
     {
      "src": "中央社-政治",
-     "url": "https://www.cna.com.tw/news/aipl/202612300311.aspx"
-    },
-    {
-     "src": "蕃新聞",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hb2VHaXI0MTlmS3JfZGUwalN4eFJVbmhxRmlmaHhPSGJBQUpVZGNPdFRvQk9XX29tZjdUTm55b0dlRmFGaXV3VE0teURMVVdtRFE?oc=5"
+     "url": "https://www.cna.com.tw/news/aipl/202612300313.aspx"
     }
    ]
   }
@@ -60,43 +48,41 @@
    "title": "國際領袖動態",
    "items": [
     {
-     "text": "專家爆川普私下稱若中共侵台，美國距離太遠而難以協助",
-     "detail": "報導披露川普談論台海局勢時，直言美方太遠、對此無能為力。",
+     "text": "川普研議對伊朗大規模動武並警告古巴",
+     "detail": "川普召開內閣會議研議行動，魯比歐傳達條件警告古巴耐心有限。",
      "links": [
       {
-       "src": "自由時報",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80eG5WODRvLUlLU0hXUmpWVmFPZjFpRWp4RFpGaFBTQkJWTmpjOVNwZGZhbnlTTDh2blVEQzFCclVvWktMZGc4ZzN6a0lSci1CVnFTeEZ1dUw1RUswODNIX2c5MG1pclNLMFHSAW9BVV95cUxORnBocElfS2gwdV9rWTRlRXJxTTBQOEgyNEJCX3QtZ2QyYUx1YmZjNVFOMjZ2X3pzOWxFZU05S01hLVVqdUZDQmowbk8tQ1pCRi1fYi1OMmlnVUROTEhNNXJUMFpiVHhuOEVMSXczQ28?oc=5"
+       "src": "中央社-國際",
+       "url": "https://www.cna.com.tw/news/aopl/202612310027.aspx"
       },
       {
-       "src": "NOWnews今日新聞",
-       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWR1NHNy0zS2Q2VE1pVHhFUkI4OGRPWE9OczhGblZ1b2RsTEdOTjFxNTF1QmtYZ3RZOWJ0cFhvbk0xWDh5YUN3LUhRSjI?oc=5"
+       "src": "udn",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KWnM0SG9TTGtTaFVNbUhmRWhJWGhpTndpRTlZSlNpLU0zdVY5WGFVaXVMeWVUZUJxVFNGOXUxdVVvQUNQLTc3TWFSRmZQMGp3ZTA00gFYQVVfeXFMT2FhempQWGc1UWtEZm1OV3k5X2hWclU3a1VkMlVaYWh2OGdkdUNFWjBaZmhKLWo0RmtFdGZzRE5oWFBYMGpDRzRMeVJ1MDBQQ05ET3doakxsNQ?oc=5"
       }
      ]
     },
     {
-     "text": "川普評估重啟對伊朗軍事行動，范斯會晤以國顧問磋商",
-     "detail": "美國副總統范斯會晤以色列國安顧問，商討中東區域緊張局勢。",
+     "text": "習近平會見歐盟領導人將發賀詞",
+     "detail": "習近平於邁阿密會見歐盟領導人，並將發表二〇二七年新年賀詞。",
      "links": [
       {
-       "src": "鉅亨網",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HZkhsbllSZTh1ZkctU3dzcldiVVNUckRnOXVuMzctdmhmblBhSVQ0Wmxtd25yUVJ3ZDhhT09TYTdIQThYc2wxTzhYRQ?oc=5"
+       "src": "中國評論新聞",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2UzZhblBJVDh5cHMySEM0YWRwZWNFaXBHWHVRUTM4Y0dmU2t5MmhsaVJfZmJieWIweDVkTE02emRlT0JDa0I4ajN3TXc1LTF4RFNPalNSNUFPVVJPRUpreFlB?oc=5"
+      },
+      {
+       "src": "TDM",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtX212NGQ5Rnd0Y0ZlcjBTemtlOWRzelg0QjhsZ1VuVUNFYVdjSEVEWWFRQWVGRndkaGN3cDdqNDgyY0J2N3BHdFZGMWZIcm1uOG1kTmdEQ3c?oc=5"
       }
      ]
     },
     {
-     "text": "中國國家主席習近平預計將發表二〇二七年新年賀詞",
-     "detail": "官媒預告國家主席習近平將依慣例發表新年談話。",
+     "text": "高市早苗開始冬休迴避美襲古巴",
+     "detail": "日本首相高市開始休養養精蓄銳，並迴避表態是否支持美國襲擊古巴。",
      "links": [
       {
-       "src": "央视网",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT19EdVF2ZFllRGtGMi1HSVQtelpuQlJiRFNMRzJTQ3dLMkJpLTg1bU1SeFhUVWctRnpzaE5kRFgzLWZsejlwVklXSEg3YlVDUkxLVFQtN1h2NVpuREtqZEczLTdicGJYci1wUTRDNk5pa0xJeVIyUG5lQW9rVGhxSGs0Z09fZUF4alBxT2Y2UnJoYUN4R09R?oc=5"
-      }
-     ]
-    },
-    {
-     "text": "日本首相高市早苗迴避表態美襲古巴，憂引發美日摩擦",
-     "detail": "高市早苗對美軍突襲古巴行動未正面回應，以避免兩國關係生隙。",
-     "links": [
+       "src": "共同網",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03cW80S1VJTm1KY1VjNkVFZERyemt3bmNldEl5R2JEaXFVQU1TX2JFMmtJSmdJSFR2WXZVREg1T2Y3VUNsNzVKWW1xSG9uYzNoaGJjM2pwSHc?oc=5"
+      },
       {
        "src": "共同網",
        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qLVJ0Q0h6bFhVLUlBZ2FtajBVdUpiWDBCTV9ucUhpZ0lFVURvcHVsVnVhdjktWXFNTS11RDVLZ1pZZktXTUtEbUlabWswT3B4ajNpd05Wbkw?oc=5"
@@ -104,26 +90,16 @@
      ]
     },
     {
-     "text": "韓國李在明提名代理檢察總長李定炫出任檢察總長",
-     "detail": "韓國總統李在明正式提出人事提名，由李定炫真除接掌檢察體系。",
+     "text": "金正恩表達對川普好感並盼深化朝中",
+     "detail": "金正恩發表年終演說稱對川普有好感，並指2027年要更加重視朝中關係。",
      "links": [
       {
-       "src": "中國評論新聞",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14X25CMmRvaGw4TmFnTF9zQmlmTVJ3V3NmWXkyYWs5YktHMHF6akdwVzAzZnhBVDJia0E5S3ZYTGk3Sm1Mb0JEZGFOUXdoeWhOdXQyNG50TWJLXzhwa2FRT1V3?oc=5"
-      }
-     ]
-    },
-    {
-     "text": "古巴總統駁斥川普空襲理由，強調無人機不構成威脅",
-     "detail": "古巴領導人堅稱不會屈服於帝國，並反駁美方的軍事打擊藉口。",
-     "links": [
-      {
-       "src": "中央社-國際",
-       "url": "https://www.cna.com.tw/news/aopl/202612300319.aspx"
+       "src": "香港01",
+       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPYW9EbHRpWDc4ZGxvYVZidV9hYkFEc2hIcEdJUUU3Mng0WG9pYm92YnFiN3g2Y2xUc0lJS1daUXNvclFDeDhzdThLTXRsdzBONnhpT2w5dEp5S0xOb0lDUHJWWG5CWTFvb2diTzVZLVAxM1A2YzdXRVVneHk3NjdVY09aME9JdHN2LTllSncyX1R0U3lVN3pob2xoeGk2cW91Skxod3BESEhJZk13bEQxVlo3YVhzWE80aHBGNFhoY3hnTjRKalZzTUJ6dHBTaHk4ZWJ6dXlZU2ZwYXE4dTljekN6eEhfVFlvbXVPYUYzeVR1YmxER0JfTU4yTUVGUzdiU2hSV1BPdE9uUHhWeS0zQlNIV2NPU242MlVDU3JfazZoM2d2enNyV2NYTEZHaWZC?oc=5"
       },
       {
-       "src": "BBC World",
-       "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+       "src": "旺得富理財網",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ocmkyYnZUVF9lSDA3N1VCN0dQYlpqRHI2SFBhMjVQWUZSMXRyVnZFZW11VUIwSDBpTUI3UHRHWUdMZFVOTVVLajFTNkZjNWRXR0VMdW91WVdEel9ZWTBFcnlsNDhqdi11SGc?oc=5"
       }
      ]
     }
@@ -133,18 +109,28 @@
    "title": "國際會議與機構",
    "items": [
     {
-     "text": "美國攻擊古巴，北京於聯合國呼籲美方回到對話協商",
-     "detail": "中國常駐聯合國代表針對美軍空襲行動發聲，促美透過對話解決。",
+     "text": "聯合國秘書長古特雷斯告別總部",
+     "detail": "聯合國秘書長古特雷斯正式告別紐約聯合國總部。",
      "links": [
       {
-       "src": "中央社-兩岸",
-       "url": "https://www.cna.com.tw/news/acn/202612300265.aspx"
+       "src": "香港文匯報",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CbkNFekJKckRJNGJGT1p0U3RROTZQX0tWbGJ2Y3VuMWotN3VaTjhWRkp1d0djalRkWFFnandmMXBCajFIam1xcjRLQXRHRERSczBlcXdRWU43OEhHN0FScExMZFJwLS1YdTBuX2prREJva3JFUDkw?oc=5"
       }
      ]
     },
     {
-     "text": "中國回應世銀等機構調高經濟預測，稱將創造全球新機會",
-     "detail": "面對世界銀行等機構上調經濟增長預期，中方表示將有利全球發展。",
+     "text": "英國首相擬於G20峰會譴責俄國侵烏",
+     "detail": "英國首相表示計劃在G20峰會上公開譴責俄羅斯入侵烏克蘭。",
+     "links": [
+      {
+       "src": "TDM",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXZmbHVHTW43LTczclQtbkR0alUxMnBxYzZrSWI0ZE9nQnFZdHVYXzZibmtGVGV5OVZKZXdnUlBXNFpHcWdpaG04dnVSNG45MXlfVU9XT0RTaGthQmE3eG1oUFlyXzlySmYtem45VllJeDB2d2FmQkx3cC1QOTU3MEFvVkIxRWxGWGpnY2x5cVRDZE1TX0dpVGkxcWdyTXQy?oc=5"
+      }
+     ]
+    },
+    {
+     "text": "中方回應世行等機構調高經濟預測",
+     "detail": "中方表示調高經濟預測將為全球創造新機會。",
      "links": [
       {
        "src": "www.5news.com.hk",
@@ -158,8 +144,8 @@
    "title": "台灣政府與立法",
    "items": [
     {
-     "text": "卓榮泰主持道安會報，設定明年行人死亡人數減少三成",
-     "detail": "行政院召開道安會議，院長卓榮泰宣示降低行人交通事故死亡目標。",
+     "text": "卓榮泰主持道安會報定下降載目標",
+     "detail": "行政院長卓榮泰主持會報，設定明年行人死亡人數下降30%為目標。",
      "links": [
       {
        "src": "中央社-政治",
@@ -168,40 +154,36 @@
      ]
     },
     {
-     "text": "蔣萬安與李四川將出席院會，向政院爭取399公車月票",
-     "detail": "雙北首長親自出席行政院會，爭取中央補助雙北公車定期票經費。",
+     "text": "立法院三讀通過病人自主權利法修法",
+     "detail": "新法規定見證人僅需一位，且家屬不得違背預立醫療決定。",
      "links": [
       {
-       "src": "FTNN 新聞網",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiYVY0ZWtBakFKVUlQQVJVNHZvTF90WW56RS1XbTktOHFSd3phN0xTdEN2eTYtTkt2MzFGemJUU2VVbDhNM3ZneUNOYw?oc=5"
-      },
-      {
-       "src": "中國評論新聞",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYYWZuNlU1a1p0WFZpVnVpZ2ZmWFBJR21BdDRuaHRSZXIxY0ZaUTVTdnVwWktmQTNNaE5OUnRTdmFxMTJkVzU0RW1WcUcxdXVGQ1k3dkllbW5pX0MybXhkZzNB?oc=5"
+       "src": "康健雜誌",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84NTV3dlRveFQ0b010cWxRTlpVaWd1YTc1R0RfRm45RGhRdS0tbk9UWDFzX2tTaE5naEFidzhwLUU0ZmNQdnYtYVZtaFhaYVB5dEFnM1R2aHk?oc=5"
       }
      ]
     },
     {
-     "text": "立院排審重罪不得假釋修法，朝野對開公聽會意見分歧",
-     "detail": "綠營要求先開公聽會凝聚共識，在野藍白黨團則主張直接審查。",
+     "text": "朝野對假釋門檻與重罪修法未達共識",
+     "detail": "綠營主張開公聽會，藍白主張直接審查，法務部指戒護人力將不足。",
      "links": [
       {
        "src": "中央社-政治",
        "url": "https://www.cna.com.tw/news/aipl/202612300311.aspx"
       },
       {
-       "src": "蕃新聞",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hb2VHaXI0MTlmS3JfZGUwalN4eFJVbmhxRmlmaHhPSGJBQUpVZGNPdFRvQk9XX29tZjdUTm55b0dlRmFGaXV3VE0teURMVVdtRFE?oc=5"
+       "src": "報新聞 Mega News",
+       "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPMHhnU2dKaUlxWVp0dW9QMkV3LWppZ0VzbERPTGwySks4UzBxOExYeXlMY3QwR3ZjTmhhZ0VYSEk4VTVjSEdFeC1nYlN5WGhfeTM0SElkT1gxSjEtdVZOMmY5UjhQNzN2a2U1enM3RFdXR0JHendCR1VJOXZGSkRWeWZTVExkU19Za0ZKRTRUU0tkQnpJQ0xDb0lrWDA5al80LXdmSHF0VjRFMnVRb09hcmVVUFJOU1kxWXBZM1I3MlpCUXRvZUdtUk1vVm9HTHJvUmI2RnRSSGcyczgtWG5FdVRDVXJ2ZjJ2T1poWjdScWs1VDdRSlZLa0VBMnQzMS1JRjRTc2VjMTZLMUdQcGNTdi0zNTFLd2VSMHhBVV91LXNvNG05TlpXb2g4aDYzSzlDb2k4RFlHSzJnRksxeGRpdGN4RmJVWGo1Qi1JbnI3SGRZSU5hX05NM2Y2c0lDWEV4bWFpZEhmbw?oc=5"
       }
      ]
     },
     {
-     "text": "人工生殖法排除代孕條文惹議，立院衛環委員會爆口角",
-     "detail": "在野黨質疑排除代孕助長非法，執政黨立委則主張重大爭議另行討論。",
+     "text": "人工生殖法審查因代孕條文再告卡關",
+     "detail": "藍白聯手要求納入代理孕母，立委爆發口角導致審查暫緩。",
      "links": [
       {
-       "src": "中央社-政治",
-       "url": "https://www.cna.com.tw/news/aipl/202612300272.aspx"
+       "src": "TVBS新聞",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Qc01VeEJmeFZ3c1NkaHBnNkdWZEk5NkpFR0dxVUE4MnFLS0hJdG56MXhkMy10TEZTLVVsY3pnV3dHdFNnd0dseGt2ZHM5X25YQXZV?oc=5"
       },
       {
        "src": "風傳媒",
@@ -210,22 +192,16 @@
      ]
     },
     {
-     "text": "國土署列管農地違規超商702家，已有212家合法或停用",
-     "detail": "政府加強查處農地違規占用，國土管理署公布輔導與遷離執行進度。",
+     "text": "蔣萬安出席院會爭取雙北月票補助",
+     "detail": "蔣萬安與李四川連袂出席行政院會，向中央爭取雙北399公車月票經費。",
      "links": [
       {
-       "src": "中央社-政治",
-       "url": "https://www.cna.com.tw/news/aipl/202612300295.aspx"
-      }
-     ]
-    },
-    {
-     "text": "陸委會公布ECFA早收貨品占對陸出口比重降至11.7%",
-     "detail": "陸委會說明兩岸經貿現況，指出早收清單貨品出口比重持續下降。",
-     "links": [
+       "src": "FTNN 新聞網",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiYVY0ZWtBakFKVUlQQVJVNHZvTF90WW56RS1XbTktOHFSd3phN0xTdEN2eTYtTkt2MzFGemJUU2VVbDhNM3ZneUNOYw?oc=5"
+      },
       {
-       "src": "中央社-兩岸",
-       "url": "https://www.cna.com.tw/news/acn/202612300274.aspx"
+       "src": "LINE TODAY",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ONWFhQ182MzBORF9jZElKVzdJLWhTM19nUnNhMFhheXJtRXMxeTI0cGFBaHdPVXNkREtOUlJkdk0yNjIyUWYxSjlQdG9kb1FoUnFVU0h3?oc=5"
       }
      ]
     }
@@ -235,8 +211,8 @@
    "title": "其他重要新聞",
    "items": [
     {
-     "text": "台法首次攜手人道援助烏克蘭，聚焦能源估240萬人受惠",
-     "detail": "台灣與法國首度展開跨國人道合作，協助戰後烏克蘭基礎能源建設。",
+     "text": "台法首度合作人道援烏聚焦能源領域",
+     "detail": "預計將有240萬人受惠，為雙方首次合作之援助計畫。",
      "links": [
       {
        "src": "中央社-政治",
@@ -245,42 +221,36 @@
      ]
     },
     {
-     "text": "美國斡旋俄烏最大規模換俘，雙方宣布再各自交換350人",
-     "detail": "在美方協調下俄烏達成大規模換俘，莫斯科證實新一波交換名單。",
-     "links": [
-      {
-       "src": "中央社-國際",
-       "url": "https://www.cna.com.tw/news/aopl/202612300314.aspx"
-      }
-     ]
-    },
-    {
-     "text": "土耳其撤出俄製防空系統，重返美F-35戰機計畫現曙光",
-     "detail": "土耳其調整俄製S-400部署，為重新加入美國先進戰機採購解套。",
-     "links": [
-      {
-       "src": "中央社-國際",
-       "url": "https://www.cna.com.tw/news/aopl/202612300298.aspx"
-      }
-     ]
-    },
-    {
-     "text": "俄軍發射逾50枚飛彈襲烏，克利福洛斷電致數百礦工受困",
-     "detail": "俄羅斯發動大規模飛彈攻擊，重創烏克蘭電力設施並引發工安危機。",
-     "links": [
-      {
-       "src": "中央社-國際",
-       "url": "https://www.cna.com.tw/news/aopl/202612300300.aspx"
-      }
-     ]
-    },
-    {
-     "text": "中國將推行反間諜實施條例，納入AI與無人機危安行為",
-     "detail": "中國法規進一步收緊，利用人工智慧及無人機危害國安將遭嚴懲。",
+     "text": "中國反間諜條例納入AI與無人機危害",
+     "detail": "新實施條例將利用AI及無人機危害國家安全之行為納入規範。",
      "links": [
       {
        "src": "中央社-兩岸",
        "url": "https://www.cna.com.tw/news/acn/202612300317.aspx"
+      }
+     ]
+    },
+    {
+     "text": "澳洲超市巨頭遭網攻損失六億美元",
+     "detail": "伍爾沃斯表示網路攻擊事件已使其損失達6.47億美元。",
+     "links": [
+      {
+       "src": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "text": "加州強烈風暴致玫瑰花車遊行首度延期",
+     "detail": "受惡劣天氣與豪雨雪影響，玫瑰花車遊行史上首次宣佈延期。",
+     "links": [
+      {
+       "src": "中央社-國際",
+       "url": "https://www.cna.com.tw/news/aopl/202612310021.aspx"
+      },
+      {
+       "src": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -291,202 +261,162 @@
    "items": [
     {
      "tag": "臺北市",
-     "text": "北市交通事故死亡人數六都最低",
-     "detail": "蔣萬安表示將持續強化道安治理並嚴防高風險駕駛。",
+     "text": "市府新聞稿-率市府團隊出席市議會第15屆成立大會蔣萬安：尊重議會監督、攜手推動臺北持續前進",
+     "detail": "",
      "links": [
       {
        "src": "臺北市政府全球資訊網",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbG55VzN1dy1Ca2tCS2REU1EtN3VTMS1kUHd0MkpqbTZUaWZ3dUxfWjF3R2tPNWtnYXBKY2JaSjF1ckdNYmpkc0NiTGRoT1ZwQ2N0VGRQLW5oVi05WHp0Mk14MlpFQlBHZk9tYWVoWXBVeHFZMVNYZDJmMkpOTU53QkVGdlI?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmNEbGxudjkwTkRIWVdnemtOOGxxMFczdVBNSjVfSklOSUUyVDBQNWYzdXoxamloTDlEQVdieEN2LWROczZFMGIzV1I2X1N6VFQxS1YxMkJZN2wxUEF4VUhFaFYwRGMxY3l1MWJpZkc4elN3YzE2eWp5dldla1R4bHJlZl8?oc=5"
       }
      ]
     },
     {
      "tag": "新北市",
-     "text": "張麗善補宣誓就職新北市副市長",
-     "detail": "李四川強調施政無顏色，市府三位副市長分工也已出爐。",
+     "text": "新北市3副市長分工出爐…李宇翔：朱惕之最大贏家 權力平衡耐人尋味",
+     "detail": "",
      "links": [
       {
-       "src": "udn",
+       "src": "UDN",
        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IMlpKTEdUdkJuZW50ZGNBaTk0ejBySk9PQVlHZDZ2VW1QU096bTJxNWYyelJqVGVzRm13ZzR6Ym1XNmNsWmZHemJFT0VEU2ZU0gFWQVVfeXFMUHBzaUFsZ21LVkcyMk15QTVGZElBTDhMVEJwemdRVGQwOU51WWhBNzNtWktHUHdpTzZoMWtLQjRFa0RDd19IR1RzanJYenp5eWo1MkFfcEE?oc=5"
-      },
-      {
-       "src": "美麗島電子報",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94TlpXUTFVVDh2TEdoRkpBYkl4enZMNHUtUXFHbWdxVWxZcXNFQ3NVSXYwWTJ2djJzakR4Z25jVlJHQURCQ1RFY0FDcWE1Y2RwaEhrbHFnSmE3Q0UxSndaRnZ2aEtMU3NTNDduMFFWYmItc2JNaXNtR3Zn?oc=5"
       }
      ]
     },
     {
      "tag": "桃園市",
-     "text": "桃園工廠營收破5兆創全台第一",
-     "detail": "張善政期許邁向6兆；另饒慶鈴婉拒接任副市長留台東做公益。",
+     "text": "接任桃園副市長？饒慶鈴公布新工作了：感謝張善政的肯定和厚愛",
+     "detail": "",
      "links": [
       {
-       "src": "udn",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzNGZFUkdsakJxd0J4T0lDVmg2U2Jtc2xReFFoYVkxUndua1N1Y3JpeDNUeDFYZWsxeVh1em16QzJmZFE0dF92SWFWU1djbWFN0gFWQVVfeXFMTllhOXQzLVF4NjdYNXJST1JIVmEyWWZFbWpiS0RuSmZadnZQQUJSeDgyMG4tNWRoYl93ZU5paGtSYVVRTURpUVl3akFYVFlNVUdwUmJLSFE?oc=5"
-      },
-      {
-       "src": "桃園市政府新聞處",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HSjVMcE1GUklueHJNek1TUUF1NGIwWndoQW9QYTRGTDhzaGRhSGpqMmJXQjJNRGg3RkhqNUstSkI0YnVya2xuM09QNi1JLWpGQlQ1TlRhYjlHLWlSQzN5RU9GT2hZUUhBNVBR?oc=5"
+       "src": "Yahoo新聞",
+       "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPczU2OWx4bVRGcGtuQVZZQk1ZeVpZWXJrSE9fekpkLVQxek5aVXg5eHYwb05oSVRpaXhvMkljY0Z3NFBuZEp4dUZPMnB5SWFsQ3FsWUhKaXktVUxMdGxXbTF2X1VMY0JSbWF2c0MtNU5NTExpZkMwNE1kRVdWd296TXNtX3FSUXQzc0lZc1QwOFdEcTBMRDF0Y3Q3OWRCVjZ1d200b1RaZkVLRWJYTnNwaXJPalZidXlHeDdZQVZiR0ZFRVZfSUFLSVZud1dVbkhUcVAtY21zR2ZrNlhYWmVBSUpDSER2ZFRYVWY0VmZBNmlycVZaU25SV21md0lpanlZSEw5SXZiRFAxZXFPNWRPQXUyQlhMQnhNVk5JT0pYbkQtYkxqS0t1X1FEdFh2MnQ2djE2U3FmRlM3cVR0bFNsRUswOFMzdmNFdmtndGtQaXlzZnUwUWlVSVRySWJGci11bmNkTUNtNkcyM3BrbTAyTTRjT0dFaklLeWxqcHBxMEczZWhvRGhlQk5qbmU1V21XMUVBWExneHROdw?oc=5"
       }
      ]
     },
     {
      "tag": "臺中市",
-     "text": "台中廚餘機最高補助達6成",
-     "detail": "中央補助50%加上市府加碼10%，加速解決廚餘問題。",
+     "text": "何市長北上出席行政院會 盼中央地方攜手 爭取多項台中重大建設",
+     "detail": "",
      "links": [
       {
        "src": "臺中市政府全球資訊網",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wSkpWNXd4eExBdm1YbFhWeVZ0VjNYQmdVcTN2NEhwZDVndlg0ZU95T011N2I1Y0JfQ1FnRWRCNXc3WHFmQlk0TnVlNmlCRkx0YTJ1dFZuUUVKVjluNGk4?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fNG5UUU55bko1VXFuTVNvYmNlakR0UUVkTjRIRmtqbDVJcW44RnphaDlYdjdEdFoxSjFfejRiMjFOYjNmdFRPOFpGb0I0MldNaUE?oc=5"
       }
      ]
     },
     {
      "tag": "臺南市",
-     "text": "陳亭妃將赴政院爭取擴建台南機場",
-     "detail": "市長預計爭取機場擴建3倍，並宣布調高地方里發展經費至15萬元。",
+     "text": "力挺基層服務！陳亭妃宣布明年調高地方發展經費 每里增至15萬元",
+     "detail": "",
      "links": [
       {
        "src": "臺南市政府全球資訊網",
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ZER0VVRDdGl2NzNtZEl5VS1BWnZPVW1jWnNZWm1MVTFES0l1WUlMb1VZWnQwaVlJRDJYdktYZlhWWVRvQ0tXa3pDdzFUcEx0d0xGdXhWTHEyalQtRURvODNLRFR2dWdPLVhuMW53?oc=5"
-      },
-      {
-       "src": "中國評論新聞",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFa0NoMlVkMll3TXBiMk54V0QtOWNtSHVtLVNYWVJOX0pIMG4tQlAzT3gxeXVVbnJZUHZtdy1SQ3JKTW9mTndNNGh4UWV2Zy1COFZyWExIc2tZUzdhenROaUhB?oc=5"
       }
      ]
     },
     {
      "tag": "高雄市",
-     "text": "運費起跳僅漲5元引發運將抗議",
-     "detail": "百輛計程車包圍高市府陳抗，市府表示將再研議。",
+     "text": "都會到原鄉衛生局深化原住民代謝症候群防治6處健康營造中心扎根社區減重班學員平均減重2.2公斤、腰圍減少2.5公分",
+     "detail": "",
      "links": [
       {
-       "src": "中國評論新聞",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40Q18xTUE3RHV6cWNtbl9ENG5Za0hMcjJkMUdCMTg5Zm1fRnNFTDZnVHZ0VWIwRTVreTR4dk0yVDlRdGlVWjZrZFlLcXczUGhncGdTbXlpZ2lVdF8zZERoZ3dR?oc=5"
-      },
-      {
-       "src": "華視新聞網",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yTE5RLWktekwxNzZWMVI0WnFQdnhnMlZvT2RyWW5zX1IzSXF4Sk1ZanF1dTdYMDZNNUswWlMybHNTR1BUZHpScFkwSExnbWZ3aUFNNndKanVXb2JSTXN3Vld5bm8wOGR4ejNlRE9xM3Q?oc=5"
+       "src": "高雄市政府衛生局",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR0dzaDFHZ1FoSXFtd1AtUHFCQm5KS3pQdlpzX2doMDBNQlhPTzVjYWtLYkhfWU9Lc0UtcHo4akZCc0pBMVhwZlYzZ2F0TWFiWUpDVFlpVVYzX1Z2UDVRQUI1QlRQb0ZIcG1IbEozRW1WT3c4WmhiMWg2cDRnSXRJS3ZPdVlKbW9kZnRiNkk4WW9TaWxsdUdTcGdPUzRuaXdKcnBDeQ?oc=5"
       }
      ]
     },
     {
      "tag": "基隆市",
-     "text": "謝國樑視察災情力拚上班日前復原",
-     "detail": "基隆市府全力搶修各地災況，並透過座談廣納各工會與團體建言。",
+     "text": "基隆首批電動公車正式上路 謝國樑：加速推動公車電動化 打造低碳運輸環境",
+     "detail": "",
      "links": [
       {
-       "src": "udn",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sSjhWUmFGZGt1a0YzY2VONllwcHJWMmdEYk8teHRfS3hha0plRDhtbWhLeVRwRV8zdGdsc3k5Q2Q3TjZTZ0wyc3c1UnU0di0y0gFWQVVfeXFMTkU2eVpfSmp1b2cwVmxtamJUMzVuaWNERDhDblpXa0NkR3RYVFdNSHlMRDR3RVdMM2d3dW5EZ0dxQ3llRWRlUnhUdU5rUFVPMDFyRlpqMWc?oc=5"
-      },
-      {
        "src": "基隆市政府",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0bjluNVNjVXg4WHUyejVBdng0bG5GT3lwbDA0azJLNnAwZldvQ0FweFgxY0xrT0VyRkViYmd2cjl3WWhvX2k2aEl1SUNtT3ZBWnRKWXVzRjM3Zlh4SWc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xUmw2cld4QzZMdUl3Wl9qTldYVDJqTmVEX3daNHl4R3NsRVNEaUNpd0ZxTlhWMFUxQ05YcWo3ek5TUzFzck5NWjQ5ZlRtU3pLWTREVE1wX2NKdFlfMUE?oc=5"
       }
      ]
     },
     {
      "tag": "新竹市",
-     "text": "竹市垃圾量5年增加逾26%",
-     "detail": "市府資源回收與申報管理待改善；另敬老愛心車隊新增生力軍。",
+     "text": "竹市榮獲行政院「災防金鐸獎」殊榮 高虹安市長：深化實戰防災量能 打造韌性安居科技城",
+     "detail": "",
      "links": [
       {
-       "src": "中央社 CNA",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xaHh5YnM5c1VhTFN4TVlfUm9fSi1GVGVzbE9YUmZUWHFPa05CdWVfekVfTHd1M1VnTEYxU0thN0lPbU1lQUFzQXN5U0ROZkNyaTc1VTZ3?oc=5"
-      },
-      {
-       "src": "LIFE 生活網",
-       "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPMldvVnVvOHJLNWZmQm1QTnM0V041S1ktNlBFOUhZcHBBTG5LR0VOLW5QaGxIYzhXQVlBNEVYWHI0allyQU0tVHMzWTVhZVV2Uk1DRXNJcER6eG5zR1hCQXB1U0pjWGtlRW5ibWdTblFpQ2pudkJJa3NXWWhmY0RzSVRlR1JpMDZOZkc1QlZEQmtJOE5ZdzNQcmt0TjJLQ0Fzd1c5U0FJd2czajM2ZTg2LWZRcXpQcERWS2hxZWQtdVdqYVk4WDZ3VU03NVEwYll4QmswRkFTM19aamxVdHpwdE03MkdIbDByU2FjNTRyREJ1S3c1WG5XWjM5eHc5ZVFWOGFtazVGbWhiSDVnTkI1cDF2OFUwZGlTeXFaTy16RTRGMDBYOHF6RjJaOWtuQWZFdEZiTU9SelZkQmY2QW5BVHVzNDFTejFjUWhCUTdMYzRpbXo0RUJDWW9VMGpHNXM?oc=5"
+       "src": "蕃新聞",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14ek04bjFsdk5jbkxwY2dfRVczVHNHMDNqYUpxdC1reTA0WnVPV0d5Y256bFdlTS1yNDk1UkR4WEZCb1d4ckwzMFFlcnJKUHhZa0E?oc=5"
       }
      ]
     },
     {
      "tag": "嘉義市",
-     "text": "吳容輝加入嘉市府團隊助陣",
-     "detail": "王美惠推動政策助青年回嘉，地下道改建街友移宿問題則加強訪視。",
+     "text": "嘉義市長王美惠專訪》兩政策助青年「回嘉」，輕軌建設仍有待雙城聚焦",
+     "detail": "",
      "links": [
       {
-       "src": "財訊",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkcm1DZE9BN1l1Z0pGQ3pOSl9yT01qZWsxbWEtUGsydkZtcUpoamM1NXZzcEtzTEFJb3hweVJTUm90WmtLbTlMYmoyajJNRURVSXBwX1FOLXcxeHhKay1nMFJqNHFwejM1amFXTjB6TU5UVE1GVWc4UVJjRQ?oc=5"
-      },
-      {
-       "src": "udn",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SaGZQVGNWNWpFMW9RQlp4aWlXVTdQWDNCRnRvbXY3Qy12VXFGMHJ2MjNnT2FiMEtYQTZVSlJUNjNkcHgzc2d5NW5rRTNfMl9u0gFWQVVfeXFMUFFFemNvcnVhenBOSFJXWTRlU01ZcTFwWFpjQ1VNUmRZaUNuSUs1blRSRUY4aEtHMFBxTGMyc3luN1lEZ0N1SHdzUkRmSE1zd3J4WThROXc?oc=5"
+       "src": "遠見雜誌",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yUXpVLTVoLUJFSGIzWU14cUxaTWY1bTJQNjJ5V1VSOEJPNGQ5NlU1Z1J0dmpFRGFycUhqcFRVbXVaTzBaZjNsNWR4cGFBQQ?oc=5"
       }
      ]
     },
     {
      "tag": "新竹縣",
-     "text": "鄭朝方首次主管會報聚焦治水",
-     "detail": "會中4項裁示鎖定治水、原鄉道路與新住民政策，並持續覓副縣長。",
+     "text": "新竹縣長鄭朝方拚治水 邀主管穿運動鞋",
+     "detail": "",
      "links": [
       {
-       "src": "自由時報",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5scnlIajc0X2pyckxDMGprYnpDOWZ3aEEzMjBnM0hwbEV3ZklIc1pZRFZ0RDBrVjNHbHNZLTJXczJuQ0FuY2JYMmMxOVY0QzhYLW9DekJ6UmYzV0JYR1RScG5VZ1JoRnB2b0HSAW9BVV95cUxNcml0QmZMclFQUlIxNkJNRndRX250bGlxR1lQT0hZQ1BldnlrM19uTC1jYThIVm1fNENlTWdaR2xuSGZvd0VWRmFPNlExUHVnT3prOW1vUkxseEF0MWlvd2NvVzduNFBlX0tpMVB1QTg?oc=5"
-      },
-      {
-       "src": "風傳媒",
-       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52RmlsdmdXWjg0WWJYbGItMVN0VmN6Nmp0Qzc1R21XYjZ5NGZFekNhZnlrNnZqcVVDRnIxdVZGN0s4SXcybVZPQzUxc1Z2dw?oc=5"
+       "src": "UDN",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CWk5WRGt3aGQ1bWZGbXBDZ19DVkVLdjVtVEVvMjNjdlA2Ykt2X1dmOG13cHBINjR2NDl6MkdRQXpvY3FobVdGMDc0T1M4Z3NL0gFWQVVfeXFMUEZnaVg3bDJjcU52d2VteVo1Y3FnR2oyMUY0NjlXb2VsWWFlZ0NwVGk3LS1Ea1Jpc3laTk5RdUxOYW5uMlBMVlNvUUNTeVc1WHl1WGZOT1E?oc=5"
       }
      ]
     },
     {
      "tag": "苗栗縣",
-     "text": "苗栗縣公布116年三大老人福利新制",
-     "detail": "縣府持續推動福利政策，縣長鍾東錦亦允諾協助各公所解決問題。",
+     "text": "中選會頒發苗栗縣第20屆縣長當選證書 鍾東錦宣布：530萬選舉補助款全數捐出做公益",
+     "detail": "",
      "links": [
       {
-       "src": "蕃新聞",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zOVRnRnYyMzlVcjNkeGE5QlY3YU9fV0FmcFNlenJVQWFBVUl4VXdVanIwNDZSc083ZUZUckk3a3l5WHJ5OHpTZktxWU5WMHJkX2c?oc=5"
-      },
-      {
-       "src": "風傳媒",
-       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wQVNLZzVZUFdNQ3M3cno3b08wd3hVM1E0MmtaUXNSUU9UY2FJMFB2aThGeUJ3d0lIZFpXMmJ1MVRVaDA3ZHF0R0kyZ3IxZw?oc=5"
+       "src": "苗栗縣政府全球資訊網",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zSThUckRBY3E5d1ZVVXFjT0lCX252N21BWExhRnp2c3J5NHNzelhoWDZmTUsyRTRpMHJhZzN2U1FDN2dhWG1pQ1pLY2FoUUdDV21TZVppSGlPVHBRMEpoclBnbHdMdE5xZDBtTA?oc=5"
       }
      ]
     },
     {
      "tag": "彰化縣",
-     "text": "彰化新縣政中心評估兩大選址",
-     "detail": "新縣府將彰化火車站及台化廠區納入新行政中心興建評估。",
+     "text": "彰化縣政府新任機要秘書陳俊南",
+     "detail": "",
      "links": [
       {
-       "src": "udn",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLVnBiZ2pEQVg2NDYxU2xnaURuNzJjSUJOYTZTQTN4ZVFzUEtnWkotcTMyeGNkSEwtc0V3aFBwQ1FVcTdFY1ZIdGVMRVh3R1Ba0gFWQVVfeXFMTzFQMGlxNkltTHAyRDFkSXhzYmpOVWF6WG9IbWloVlFkdGR0ang1UnhwZ0ZxajUtbG1pbXVvWE9aa2ZVc0FtUy1RcUZsUnUwOEdmSkhGU3c?oc=5"
+       "src": "彰化縣政府全球資訊網",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLTd0OUxYRFI1SWNVNWRIdWFUbFV6dlY1VF9wUnp0bUEyakpqY1lxQmJ2bFlyWEhfUDlLd21MeGE4XzFXSUZqSnRFRTFydG9FR0doRzJjUGVRQVBncFdjZmFIYVlvTDRvUmJIVllNMWpyaFJGazZ4T2FSYVRSOHdnU3haTm5UakhaQ1BZ?oc=5"
       }
      ]
     },
     {
      "tag": "南投縣",
-     "text": "草屯銀樓霸榜18年奪南投地王",
-     "detail": "該銀樓蟬聯南投地王；縣府亦加強長照偏鄉服務與年終巨大垃圾清運。",
+     "text": "南投地王連18年不敗！草屯這間銀樓每坪55.5萬 地價多年沒漲",
+     "detail": "",
      "links": [
       {
        "src": "自由時報",
        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1R21lR0hqUHJDaFpfVHlfSWNGLTVGU2s5S21LN3QxMG9Id25Tb2ZzcW5iMGdkdjA0a1dQVXg3dnVKT1hzS0YydXJHOVhSQzJ6?oc=5"
-      },
-      {
-       "src": "台灣好新聞",
-       "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOX254TFUxUkowcGNnMnFDemEzbEc4YWhOc18tREJZdWVLTHpWRXhZUXZEZDFlTTZndzliMGJLeDVPVGstclBaejBmRDJvRnJ1bXo4Rmc0U1ZvNjFMM2ZNY21CLV94cWdmdHBJOXZUX1BlSEFmVUw4VDVEaW56bEF6d3VhbUtkV1prLWRMVUdvbG1qQ3RyQTQ3MVJHOWR5UjdnR2FybHJGUjhlNlhHN2kwTVVNcGNBcG9hWFJuS2t0NmZRZUpoeU9nV2QtTVpPX1B0ZlAwZnpudVpSUHRQMjhPM0hWX2IxZV95ZVlicDN0eGgwUWRNX2FzczMwTHp4YUdwdjRRbXc2bnlnX0RnNDRsSUlLWFlnUWFFbEZJZnQzOTQ3b3QweWRmMnBpTmZWQlo2Y1ZnelJ2bUdrY0dhZXN5dDUzM0g1bjJSYTJIbmZwcjg3V1R1WThVZTBJY0VvY2VzejM5OWRUaGxVZ3B0dDRyZXB1NWtRZw?oc=5"
       }
      ]
     },
     {
      "tag": "雲林縣",
-     "text": "民進黨立委補選提名蘇治芬參選",
-     "detail": "雲林第二選區立委補選，國民黨預計徵召顏婉儒迎戰。",
+     "text": "國民黨雲林縣長選舉敗選　鄭麗文：危機意識不夠",
+     "detail": "",
      "links": [
       {
-       "src": "台灣華報",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gbk44NjdibG5UXzRlaW5fbE1qV2Q3bzFMYWlRNlBKU1ZYOGUzU3k1YlQ1UmZnWlNoZ0hzMjNKenFscHhCaHpkMjFzdFRSTlpEbzEtWEpJeVZkZnFsQzdhUnc4V0ZxeDR6Tzdv?oc=5"
+       "src": "經濟日報",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTFo1MTQxTmdKMEFiaU84MklLdWlXN2daYVFIWWJPblRNckFMYjgtU1FBOV9ZVVBrSWVjNXY0c09tWThHcV9uQUV6dUFYMTZnbnp1bENCZ0RMdWh3RnpoSWR5SWQyWXlFQVc0ZzRoeTlKaExVSi14Nmd1bkJrZjJ2WkIyYTQ3c1pvWG1DblFKQkfSAV9BVV95cUxPWkx2SlBiVW1vY2c3eVpqZmxrZlllM2UzVWNzVWlRSi13SWFtdHltX0NkYXMtT0dVT2RpNjQ5QTJBdWtkaElOTVlORl9oeWpsMDIyTTZMN3FsNGRJQW9rOA?oc=5"
       }
      ]
     },
     {
      "tag": "嘉義縣",
-     "text": "翁章梁獲徵召參選嘉義海區立委補選",
-     "detail": "蔡易餘將留下競選總部及團隊人馬全力輔選。",
+     "text": "翁章梁獲徵召參選嘉義海區立委補選 蔡易餘留競總及人馬全力輔選 | Newtalk",
+     "detail": "",
      "links": [
       {
        "src": "LINE TODAY",
@@ -496,102 +426,70 @@
     },
     {
      "tag": "屏東縣",
-     "text": "屏縣府標售土地長治商業地破億",
-     "detail": "縣府公告4案共6筆土地標售，來義鄉南和衛生室重建也已動土。",
+     "text": "元旦連假冷氣團南下 屏縣府籲農漁民加強防寒措施",
+     "detail": "",
      "links": [
       {
        "src": "自由時報",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oenplMDJ0aEgzc2g1enV3QjdJa1RVUGlWajlyY2VRSDFIMUp0OWNrVmdqeUs5Rm1pNmZrUHRPWDcwaFlxVl80aFFhQjVMSnY5?oc=5"
-      },
-      {
-       "src": "僑新聞",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zMEkxTXoxZjZGQXVZTnFJNXlycWhIV1d6ZDhzS1ctbnBiMFFVSC1rWXJyMmY2YUVvSVk4X09ScExJSmtiNk9mOEhxbw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LR05ZSGRvTEVEcDF6NjRiNmk1TG84WWZUaDNaXy0wQW9pUkdWRExKdUtVaHh4aXRpc19CUm9SUlRMSzBQSkNiSFZsd3ZxbXd3WTJGaEFDZmlNODZGblRSaW1xWGrSAWpBVV95cUxORldyTUZaY3k4NWstSmx0VXc1WERoZl9BWFY5NlotR1dwUXlxOVhDSzZUTUtxWHNzSE9kSUpIUnA1dDdzRHVmMnd4TlJadUhheDREaWpZWGpXRXJaRW5TY3ZacDl5dVk0TlZ3?oc=5"
       }
      ]
     },
     {
      "tag": "宜蘭縣",
-     "text": "林姿妙抗告遭駁回續押禁見",
-     "detail": "林姿妙兩子及楊吉雄交保遭撤銷；新任縣長林國漳則已就任視事。",
+     "text": "「2027歡樂宜蘭年–蘭羊勁賀，宜然好年」 紀念紅包暨春聯發表",
+     "detail": "",
      "links": [
       {
-       "src": "PChome Online 新聞",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWV9pMFM4NlJkREU5X3paVC0ySXpiMmh0SkE3dlUybHdxTGpvTjJBRjQ1eV8wdWVHVTVZd3VfODE3Nk9ib0ZPNUt1NlZaNU52WDRsSlFuNVoxV2o5Z1NuV0tkSE5nbU5GYU5YWVk5ZDI3MjludDNnR2pTeDNRTUp4RHl2cndJQmlZ?oc=5"
-      },
-      {
-       "src": "自由時報",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16VGNQdkQyZVl4MG85cGczcGZMMS03Szh4d3hpdkUyQk5DWXg0LWctQ2JSalBYUVQzdVlwYzQtWGo5d1lqOUpQdThMSmVoeTNOeXNRS2tNNXd3OGNIbXJUb3ZqN3J6WlNDOFE?oc=5"
+       "src": "台灣好新聞",
+       "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNRF9lZjM5RVV4X3NsaFpJdE5EWVllZ0UzTHYtWWhWZjNLNEltMnRKaVZVV2pybDFvLS1NQzVWOTYzdWc0V1pvXzdWY2pQYVVLZzN3R1hMZ2NFdnZRSmlMMFJWU0lTMm5EME1JUWNhcnNVOEJKeThsdXhZR3E2S215X3dEUHhuaW1yLWtOZmw5d3FFNTJKOXc3Yzd0T0lpUFdFLXE3b0wzMmhLbkxDYmR6MXNfQ3JqMEpXWENoaW5Vdk9xUGt2ZjBtRmV1d2Jael9wMGFEcVRBMDM3RHcxcjJGYkpmbHNTalNTYUxlU1lHZm5CQ0xUaTBOLWdJU3BVRHVFczhlQmJfUnFNbHNDUEh6OGhtdTVVdk9YQ1NaOG5SVGZaTV8tZVNhX0NNclZxekpoY3JNVXVzekQxaHdCTFNudmZ3Q3FrZzRQYkFkd000N3NTZmVGelV2NUV5YVM3bXVCd3daNE9zQnpMTm9JdVlYZC1qWnJsNzllNGk4anBkNlAxcWlTbjZhNGF5QTNZaW8?oc=5"
       }
      ]
     },
     {
      "tag": "花蓮縣",
-     "text": "花蓮縣長游淑貞面對面拜會議員",
-     "detail": "藉由直接交流促進府會共識，並聽取議員對地方各項建設之建言。",
+     "text": "花蓮縣府人事處交接 吳賢惠榮退 蘇俊榮監交推薦林美秀返鄉接棒",
+     "detail": "",
      "links": [
       {
-       "src": "蕃新聞",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3NXhqTS1oSjlIREZoRU5UQURDc2lOMkVxZWRwV2pVVUQtVGFuc0JKaHVyRzhNaW5USUxSLW5OZGxqa1VGcFBKQUN4aTlUUG1yNEE?oc=5"
+       "src": "17news民生好報",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wWlBVNEEzQk5YOU5xLTRGTy1pOEtSNl82NXNiMVJGTzRwN0s4TzR2MEFyd19HNTVXYVNEZ2ZWa1JaUHZSYzFiQXN3?oc=5"
       }
      ]
     },
     {
      "tag": "臺東縣",
-     "text": "富岡港元旦起增收30元清潔費",
-     "detail": "船票外另收費且三類人免繳；東南亞近3千名包機旅客亦抵達台東。",
+     "text": "公益平台文化基金會、江賢二藝術文化基金會敦聘卸任台東縣長饒慶鈴擔任最高顧問及榮譽館長",
+     "detail": "",
      "links": [
       {
-       "src": "公視新聞",
-       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vYk9iUDlRS3hiWkloYTVrcDRTRGRNNUhSaFBXU3FfXzA0ZXhtQ0hRZy1IQWdDbG5Sd2Jibm1KXzV2QkxmelNUY09Sb243X2s?oc=5"
-      },
-      {
-       "src": "ETtoday旅遊雲",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zZldiQzV4Qzg5TWdMa0V0U0hwN3o1YTRXY0Jlc1RXbk1mQjZNQll2SWhCRy1nTFNaMFhyR0ZXQ3VQWFFWZFY2ZHBpdURNMXMza19iajBzTEhhd9IBT0FVX3lxTE1fNS1WbGtZMDY1ZG1jR0pIN2ZGdzZsLVpFVzhHUVNlbmRON2NCY2sxN3ZIeXRiYWRZS0V3TVJTZDlkeEF2OFgyZXZlYWdNeE0?oc=5"
+       "src": "墨新聞-MORE News",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE95WTVxZFVPbG5qQXd5VGxKa3JlbE4yeVVDVUdJSlZqT1F0emxoMlVCWS1yY3E5eVROV1N5SEM3Smtadw?oc=5"
       }
      ]
     },
     {
      "tag": "澎湖縣",
-     "text": "道路管線開挖後須修復一車道寬",
-     "detail": "道路養護回歸縣府，陳振中會見台電人員研議道路整合與修復規範。",
-     "links": [
-      {
-       "src": "中時新聞網",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LbmtzZkVVNnVzTEMwOEY1bXAwc3ZPenNLUlByU0VkT0ZVUmt6bzUtZllCMHN5TkxnOGlHV3VoZFFUdVFhUkNtRUFHcDJ4QVZ5YnZjQU9BTlNqSWVSbmVTenFOdDhlcW9TeUNvVzl3?oc=5"
-      },
-      {
-       "src": "自由時報",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UcWRwekNGTGhOSzJoQk9oZDdHV0Q5Z1dqTzFUbV96NFc2NjVmVm5oaGxZVXFfemc1ZmZQLTd5ZEdOSl82NElFaHFrT3BVQjljdXRLRUJ3akM3aGFiRF9xM3BOdlgwLVHSAWxBVV95cUxNckNMbmtRdW15enRmOGFrcjdFcUhVNzF5dmdUaF9uWndRcFpEYzNra09UaUU3QzRYY2pJSzFQVEthZFh6aDFQbXBnOVNwVEdwNkkxQ1BuV1dXM3lVNWZjd21CYnpNNVJqM2Q2UF8?oc=5"
-      }
-     ]
+     "text": "近期無相關新聞",
+     "detail": "",
+     "links": [],
+     "empty": true
     },
     {
      "tag": "金門縣",
-     "text": "金門縣議會洪若珊與許大鴻掌正副議長",
-     "detail": "正副議長順利出爐，金門國家公園亦拜會新縣長陳玉珍談土地管制。",
-     "links": [
-      {
-       "src": "金門日報",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VMzRJdkJYWVRnLWJoZ21DMllQMkE5OTZmZTJzWUlIODNsVzY5QWlKQzhXUkg0TTRzTXRSR2JaZDVna1doLXU4SUMzTjlXR0FVRGtQWTF3a01PUQ?oc=5"
-      },
-      {
-       "src": "台灣好報",
-       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TUkpIMGg5cTd0dGh6cW5QQ0VEd3VId1pBTXZXbC13dHpXVXI1c3VremRrNFdCb0NCQmpzN0lLeG16LVo4d25JcWp2TU0xVWFURW5n?oc=5"
-      }
-     ]
+     "text": "近期無相關新聞",
+     "detail": "",
+     "links": [],
+     "empty": true
     },
     {
      "tag": "連江縣",
-     "text": "連江縣府發布小內閣人事布局",
-     "detail": "陳明傑出任副縣長等8人就任；縣長王忠銘亦呼籲增加小三通航班。",
+     "text": "連江縣府公布人事布局 陳明傑出任副縣長",
+     "detail": "",
      "links": [
       {
        "src": "中時新聞網",
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43RnZReWlNWmZzeFVlS2Z4ay0xS0FySzc2NFlybnVfQkhzU1laQlN2b2pPY0FIRUNIY2JCalY4X2J4ZHJzYVc0UHoySTZicmJydE5jeEhMdnhIWks1cXY3eDBMdTlwaTdrdWZjX2VR?oc=5"
-      },
-      {
-       "src": "中國時報- 翻爆",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1lQeWlqS3NfeWxLOWJndVZUNmF6dExYT1BLWjdRcm1ROGU1dFhGQlBYcF9iVFdvT215OXhFeE9KQ21aYVJFVThGNVQxUWhscHR2Sl9GSXFaZGxkZDN2bkNpNDlLZlZZbzlYZ0JqMmVkdk1jbjN4Nk5QRjE0cE9IckVkN1lmZw?oc=5"
       }
      ]
     }
@@ -603,121 +501,89 @@
    "items": [
     {
      "tag": "內政委員會",
-     "text": "立院決議測速照相不得隱蔽設置",
-     "detail": "內政委員會通過主決議拆除隱蔽測速；立委另促縮短殺警通報時限。",
+     "text": "馮成列席立院內政委員會專題報告 (圖)",
+     "detail": "",
      "links": [
       {
-       "src": "報新聞 Mega News",
-       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQX2ZQLURJOU92MkpGVmdTc2h6N09ienp3ekNkUWpMRHV5c2VYdEpGd1FtOGY3S1NYWXR5Uzk4RU1GdHBoVjFEMDNZeHVWQzQtUGdleFljLVZQbDBZV0xCbDlSTVR6MHp5Ymh0ZEViS3V5dDRDamQyT1BIM3JDdFdHOXlneWZHMHkyMldQVzdaV2lscHRhdUI3SlRpYlRHNm9uRS1XNEJzbnVoT1Q5NlBVczJFWVFYQUo3WHlaeXpwYlY1M1pXMzhQcEhKd3hoUTI3WHlDZ2hxMG9GSFJ6blRFTjJ0Z0tMck9RVHZfZlh4UnVlaVVLaG1FWHFPdFJHSmtxbl80bVR0U0ZtdV9Mdklvak9paDVmN2Y3dk5SdG1VYkJoZzl0SkhlakpyWUZWT1lPY3RtQUF2WW01WlhydWdpdGFnSQ?oc=5"
-      },
-      {
-       "src": "自由時報",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BMF9keDdIUEpqY1MtVVVrN3pSOVFYMTlQdVE0a2VlQmg4RjdQQ05uRWJYSGNuOFo4M2thUDdjeHI1ajByV2QzaFl1UGNwUnlwczZmR1ZuZW9NNWNoa2xrQ2pfUXhMc2g5MlHSAW9BVV95cUxOVU5fRkRUdUdzYzlQNHhyMWp2ODNtWDRGSEFxVW4zbmg0VWFpNFhOSGRrMF9KbklJYmdqZzdCXzZucHpkNmx0bTkyanlqTDluUlh4cmI2MTZKUkJDQzRkUXl1WjNVazYwTGdDNENQSFE?oc=5"
+       "src": "Yahoo新聞",
+       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQWUxvanhFb2lpbnhIc3VhYVdQc0RoLUJ3UW10blIxS09CLWNSeE92TGRNejh5S0s1clQtUzRNbi1HWjJjMzBVamtwM0lnZXdyc3VRX3FlbWdleVBZa1lpMVBiQU9WVlptSlZTdUVFZWhaT0UzMnZDenA1cWNVU3FFdXJHX25zM3MwcHFVaVVtbl9nSXRBaG1CY2k0NGtCdnhiQnF6eDhTbHBtdk5DWG1ySDF5dkRlVXh4bkN6RWxkXzdlSm1waXhYc25samhoOEJ4VG9iQ2lIM09fTjlzQXh6NEhhX2tndm4tLUstb3IzTXo0NTExQmJ0SFRqcFVqVnpubTVpMlBYWHl1YTRITW5TZTdON2o?oc=5"
       }
      ]
     },
     {
      "tag": "外交及國防委員會",
-     "text": "國防部研議教召假並納新式訓練",
-     "detail": "顧立雄針對新制報告，強調每年同一季辦理並回應召員實務需求。",
+     "text": "回應召員需求與強化戰力 國防部研議教召準備假並納新式武器訓練",
+     "detail": "",
      "links": [
       {
        "src": "軍事新聞通訊社",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORi1LaTcwaWctNHF6dUF4eUdVaTRaeWxVdVlVM2ZQa25seGx3Tk1Pb1FldXI0MDhTTmNVUzU4bXE0dC1vSFB4cWJYcVNDQS1ycHJ0WEZvVFY2VnpZQVo5UVNsZmoxQ3JMb3Nid3pQeDU5M2FwWkRYTU1sZVJpYkdCa0VWRGdtYk0?oc=5"
-      },
-      {
-       "src": "報新聞 Mega News",
-       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxONmpxM2pualM4WTdKel90ZEw0WFpIOThMRFhpMEh0dEYzcDZKaDZ6MGJNY0lkTE41UGRSMU9aeTFKVlBZdG9EdnNzQml3UWY4RHFLaC0ySE5GOEdxbEhMRjBrTDgzeFpnS2x5QU9URGNnbUxOd190Z3NBaHZSYldoc3JRbERUZS1oVUE4S1AzdUttX1NONGQzT1h1NFFhQ3VsVXdNTDRPcVY5WjliZUZINUxFa1hqQTdYTTIzQmNob0NNTjhWYnNoOXFIU09pVXd1M2Z6R1NKMUZSLUhsa1hMa29MbFhwalF0RGZVUlhrQkVFLVVMMFIzU0JEaU1DcGVFUGdLMDVwN2dkMU9heXdRQjcwUVdHNldwZnFFTW1ReGpuc1ZMTDR0b1V4U0syNnlnOS1OUVh3ck9sT21DX01mWkJvQ2wwTUtmU255QVdCWHVQRTl4MENtNkd5dEM?oc=5"
       }
      ]
     },
     {
      "tag": "經濟委員會",
-     "text": "傳銷業轉許可制遭公平會業界反對",
-     "detail": "立院公聽會討論法規轉型；委員會亦考察台肥轉型及科技專案分配。",
+     "text": "市政新聞－立院經濟委員會考察台肥基隆一廠轉型市府爭取中央與國營事業支持打造北臺灣AI新樞紐",
+     "detail": "",
      "links": [
       {
-       "src": "蕃新聞",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41V1ZTaUFFand0UlhHOU9XbC1uYnR3LWdQZmNYUUducS1ic2NUM2llMW9kZ3NnN0ZiUG5wakRQa25abzltYllzQVd2Mlh1NmZYeEE?oc=5"
-      },
-      {
-       "src": "自由財經",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lNUJvdURuQ1dPQUFiQnp4Q3lXX1VEUEVudE1KRzdxS1hHQnZ1LXVqS1E1c3gzcFNZelVuN0ZpZl9KUzdJdHlGRDYwRWl0RnM5ZDlTVHB30gFbQVVfeXFMTUpSWnJQUGlEcHh3b00yUWRPbTlUOEhHWWZQZHl5aVdLVHZ2LVBZLXlqZWZlb3g0R0V1blFaSkZiQ1hjMkF3d2NmQUV3dE9mTFFSR09TdmJBN3kybw?oc=5"
+       "src": "基隆市政府",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYS1BqRVB0SEtGcW5LejR5eTFzemxKdnFYOFZsYnZzUVJOUVFzb21DS1R1cDctQTdXUXJIdnZoek5JUnZHWVZoUkFMeHBjMlpWa0N3d1NGVWkxWUphdkE?oc=5"
       }
      ]
     },
     {
      "tag": "財政委員會",
-     "text": "國安基金銀彈修法初審增至1兆",
-     "detail": "借款額度保留協商，財委會並增列財政部預算稅課收入700億元。",
+     "text": "立院LIVE》財政委員會 現場直播中",
+     "detail": "",
      "links": [
       {
-       "src": "中央社 CNA",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yWkJrX3RLRFZXZnZCY0pCdUVNU3g2eW91UUp1VkR2bDFETTd2cFRoWWdIVmZLVzFSVWZIWlZlTUFQWGhRb3Ayb2RFY2lfRmtIVm5OTlc0aUhUVVVEVkRB?oc=5"
-      },
-      {
-       "src": "財訊",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTc2huRjFkdW9KMGdxWUkyMDdodC1tV2RvNWtEZ2x5eHVSNjBvMGFvam9saTRxS2l0TXBkb19QMi12RXNlc2sxcUdWcWJJTFhBbWNMendOWXRZeXY4NGlCazVpN01CYjFIWjZnWnJtdTVpOWlEakdhWmhTTQ?oc=5"
+       "src": "Newtalk新聞",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03U0NQYTBQa3NZWWlLMWNob2NiSFBSZng3UE5qU1d4d2I0UEVrSFNSUFBzZXJZcjl3MmhmWXV6V0NYc0NwMXl3d1ZqT01OZUlnTmhBdU1nWk1JUU0?oc=5"
       }
      ]
     },
     {
      "tag": "教育及文化委員會",
-     "text": "文化部116年度預算初審過關",
-     "detail": "民眾黨砍TaiwanPlus預算送協商，國民轉介教育條例草案未入逐條。",
+     "text": "教委會排審「國民轉介教育條例草案」 截至午前仍無法進入逐條",
+     "detail": "",
      "links": [
       {
        "src": "Rti 中央廣播電臺",
        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02RGNxQlFqUHk5RGpzVFRZZzZWUElsYzV2bTlIOVhTTWQzb3lMbjJxYlRUNjY1bW5DMF9aZmVDWjVYZks0SHhHVy1PQnd4T0NVdjBtZVFWLW4?oc=5"
-      },
-      {
-       "src": "自由時報",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwZEN6eVFQbTJhSG5GVUJNTEhqaVZMdHNuQ0gxTEgyb0VwSE1GNUZIOEJTQ3B3ZEVyNlNRbUxtMUJEbzNmRUhybVJwTmhsZ2pXZm1CZXo4Q3NYZ2duVDFkOXNZcFLSAWpBVV95cUxNRTJwWlZnVDBOTTZ2WEQxN1dmYW9TVV82M0VjOUE0ZmJZUEc1azZmaHFBVjFOOUxkQl9CX2J2MkhWcjlsRkFYRFhoUGZKU0lzZW1yeGtxSjRubUdIWnBGdHgtUEc0UDdJYUN3?oc=5"
       }
      ]
     },
     {
      "tag": "交通委員會",
-     "text": "立委質疑數產署預算委辦費占85%",
-     "detail": "數產署預算遭減列4億；立院另定1月8日表決NCC人事案。",
+     "text": "立院LIVE》交通委員會 現場直播中",
+     "detail": "",
      "links": [
       {
-       "src": "報新聞 Mega News",
-       "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQNlpkdHJod3ExdkR2RUotSmpUTVc5dWdqQnpPTXkwSjc4SHRyallvb05zVUd0RVJfSEhFNjljOHp4bU1DOXlRVElKdlhMSGRIejZHUXR3SkpRM1VQSjVURmhSTHBvTmxMZGFSMkIxLTdsMVVJalh1N1FEMkxwMmdKRnpMS2xMQmhza29kYWFOUGEtOUQ2MXc0c09sY2JVT2xjM2VYQkZiMmZyXzJIRVB4Q00wZVYzX1lnNzRQRmhyenhWb1FPNmJIckxlSkllb0NVQ2RvY3E2aVNqMzdXbThuMmQ4dFBqMXZHV3Q4cnlXenYtZzhLYkpqMkRfY2dHUHAtTGFkTjZaREdQSzdRWTVDbDdtVmJobF80ZUpiSENTdVBDdzBKbXVnQzNmVTRBLUIwT3Z1OTRKbE5ZXzQ?oc=5"
-      },
-      {
-       "src": "Rti 中央廣播電臺",
-       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sWE5wUkVkejFGaUM5YmhIeHJjVEd6WWpuRlhDaHpDRDZ0Nkp1WGppMzRmRUlTdnRWZGZYNzdPRWVCajFSMXR4MlNLZzJFYTBIaGd3T1ZTbFo?oc=5"
+       "src": "Newtalk新聞",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93QmRjWW1aT3g4UGFEbWI4TlJPbzdCQlkwTTR2TXdfaTUwMGs2dW1rajVXZGtIWm5yMXFxZzZ4dkYzUWQ0Und5dmVkSjlPd2phalFFQldaQmlwcm8?oc=5"
       }
      ]
     },
     {
      "tag": "司法及法制委員會",
-     "text": "立院排審無期徒刑假釋門檻修法",
-     "detail": "朝野對直接審查或辦公聽會分歧，委員會另緊盯保護令資料介接障礙。",
+     "text": "立院LIVE》司法及法制委員會 現場直播中",
+     "detail": "",
      "links": [
       {
-       "src": "報新聞 Mega News",
-       "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQWFNkcVZzU3FzNU9kVk9QelhjRjhkNXFSNTA5OEtOTjRKdl9GRy1Zd01PLW9pQndGVnhPR2dtNFUtTE96Y2xKLWs4bWN1eno2ZUw5OVhfSl9ER1kzUjFTSWlaSjlNSWh2ek5OMTNWZGVCWG55OFR2cHdSWjlFMHNzQnY1aUROdFBFbWJsU2JlU0dmaUkxellKMS1DWmJEcWltTmRpMS1sYnhiZkpvT2ZqamtGdElublFBUXB5TEtNSXZiZTdGSEowWTFNSFRwNDhaN2lFcW14SHhxZmhlWTFYRjZCV2dyWDdSQzI0YTZkRElJR09fZ2EwWTlhYms4VkN2bnI0a240cEMtdEpPV09WTlBMaFh1cEFMNzh0ZGloVmJmUWVkb29rM252NGdReTBQU0dYd0pXLWNlRk92dGNxbU1hWHNZaHIyS0otTEhaNVBSMXZyeEY5QzlnSGpoSHZVeE1KaHdoelY?oc=5"
-      },
-      {
-       "src": "自由時報",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80Zk92RDFGbnZob2FEQXM4YzlKSnlfVVhBZVRDUTUzYjE5ZEJTNjFla3E5TTZCbHNDNUhPY3B4bkQwYkRSWXhLb3hCMHJUd2NaTTJ6Vl9hZ1c5NTNuaFRubFJScnpJa0NLT3fSAW9BVV95cUxQekxpOTUtVDNnU2Zjal91QTZmWkgwX0VrZERRRW1mZjUyUmhEamo0SnJ6ZDJyYjR4ZkQzWHkyRUxjXzRxenpzZjNrQWhzaFEwaVQ2RXJOQ0w1X2daZmQxb29ReXJnZEN0QWZyN1hZZzQ?oc=5"
+       "src": "Newtalk新聞",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wQ1hSWVg2N2NNVlQyQS1jNWxWYV9QUG81MDhyT19KcjNmY2lLYkdVQmdpcEduTGRqcHFLZWFZb3BCRng2cnY1LTZuSTAwTHpwWWNOVmpoaDVOZlk?oc=5"
       }
      ]
     },
     {
      "tag": "社會福利及衛生環境委員會",
-     "text": "人工生殖法審查重新納入代理孕母",
-     "detail": "藍白聯手變更議程納入代孕版本，因未獲共識且引發婦團呼籲脫鉤。",
+     "text": "藍白聯手變更議程人工生殖法審查重新納入代理孕母版本| 政治",
+     "detail": "",
      "links": [
       {
        "src": "中央社 CNA",
        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jY25ibHlpV29qdmlaTVFsMkcxZmxmV0xZaU53aFNYVVVoMVY5WHRZb2w2Z1FGSFllSVExUnNwZUNFc2hreFVMQ1VKSTZaVkxiTzNuNXBzaWpXaGxRU1FB?oc=5"
-      },
-      {
-       "src": "Rti 中央廣播電臺",
-       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IdXhoUWViQUhBOGZKd2RUV3dwNDBZb1luWUJXSURlaUQ3dlVBeWZjekJpU1lpamlpbWdla0VEVEtmblVSd05WRTMwTVJoM1puSDNQeS1nbm8?oc=5"
       }
      ]
     }
@@ -729,208 +595,152 @@
    "items": [
     {
      "tag": "內政部",
-     "text": "社宅改先抽後審明年2月公布名單",
-     "detail": "針對MyData戶籍個資外洩案，內政部提供民眾免費更換身分證號。",
+     "text": "MyData近46萬戶戶籍資料外洩？個資被偷也不會收到通知？快查自己有沒有中",
+     "detail": "",
      "links": [
       {
-       "src": "風傳媒",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hR19QbXI4bU9CVlNKbGZqLTVsNm9RUzVQbkFxVUNWbEJDN3RxVTFEcnNLNXlDM09lVlY1LTVvamtlakdlM2pWd2VuY1FKLXdS?oc=5"
-      },
-      {
-       "src": "民視新聞網",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1QkJyZjJNcnVmdU5EZ1FZeVhTTllmNzVBWmRZZEN4U0hmcENGaklYZ2gyaEVvVElWRTdWMDh6a3AzTjV1a2JGLWFmck94RDNmSU56UUlBRnRKYU90VWt2dA?oc=5"
+       "src": "數位時代",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQck1fRXZYTWxlSW40RVRLTmJJSUVOcmJhVGJBYm1Bbmd4UjEybFlRWFpfb2xQNVFLRGZrRTNWOU5JMmlZel9QSGFzcGN4TnVjUTYyQ1BMQ1YxQktjS1YzRW9mTlhyYTJkNGVDWjdCSGctQkE5WnhNbzBNZmZidFdMWXJfZlI?oc=5"
       }
      ]
     },
     {
      "tag": "外交部",
-     "text": "外交部向美溝通駁斥台灣屬中國說",
-     "detail": "強調錯誤言論無助台美夥伴關係，並密切注意美軍空襲古巴後續。",
+     "text": "盧秀燕籲向美確認對台政策 外交部：都有保持溝通",
+     "detail": "",
      "links": [
       {
-       "src": "鏡新聞",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1aEFUSVhPdGZ4Vjktdy16T1ZnV1hPM0NKRzluRnhiOEZCMFZMcFRvVGEzUUtLeTE3dDV0SktTM2dveFBaT1RHMVhIcG5rWXBqbHc?oc=5"
-      },
-      {
-       "src": "太報 TaiSounds",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iY0U3OEhyUW1kMDlUcmNDZndGWHVEZldmSWx5RGR3WTl0Y2M4djJReXI4ZzBneVFzRThPV2ZmNHhubzRUYlJRbDJLLV9UdmhxS2gxZ1FyQmcwd3JO?oc=5"
+       "src": "UDN",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfdDdPQVlacGh2aDlzUW1oanl6Q0tVS0FwSkdlXzBMdlc2c0JLdWxNeC1fTWZGOWNIb0ptSFdhS1RBX1dpR0pxNjJsX0lyeU0z0gFWQVVfeXFMT3hXUTZLSkh1a3Ytd3o4eW14WVZFdjlYYmpEU2ZLaUpqS2FTMjJTN1lFUWVGSEd4ZF9iZXo5a2V3d21qV3ljQkNLaGFaUzRtUHdEcjBsY3c?oc=5"
       }
      ]
     },
     {
      "tag": "國防部",
-     "text": "國防部持續公布解放軍海空動態",
-     "detail": "國軍嚴密監控台海周邊動向，立委馬文君則呼籲政策落實官兵照顧。",
+     "text": "全球資訊網 - 新聞與公告 - 區域動態 - 中共解放軍臺海周邊海、空域動態",
+     "detail": "",
      "links": [
       {
        "src": "中華民國國防部- 全球資訊網",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wQWF3S1VZcXllUGZXOENQTk1scnA5a0dfQTMwRXJrcGJJSGJEWElwbUpEaEduMnU5QUw0amU0MENTWUdhSmpERVFPUnlZNU5iRkE?oc=5"
-      },
-      {
-       "src": "元丰傳媒",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCUXBUZ2V6ZFE4OFh1YUt4TUxsY0JsMUVOcjZsek5jc3VQcENhczJiNEgtNm10Z0NFOWlyNGxHek1DLXFXNTVJd1BHZ0RDZHQ1Vl93eDhQdU50Um0wcE4wcm1fODJMcE5y?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sVnlxNk1uSUF5R3pHZVdnZXExNHZzeTMzQWZNVGI0MUEwZGhweGdwRUZ5UjZZeEdoRWtFNGZWaU40T1E2V25iVFZuM25tWXExckE?oc=5"
       }
      ]
     },
     {
      "tag": "財政部",
-     "text": "醫師加班費免稅明年5月報稅適用",
-     "detail": "標準已公告並向醫界說明；另修訂CRS辦法納入特定電支帳戶。",
+     "text": "財政部公告醫師加班費免稅 石崇良：陸續跟醫界說明細節",
+     "detail": "",
      "links": [
       {
        "src": "Newtalk新聞",
        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YSGVKU19RQmlsQ29HMEo4Z2xPNTVXb2k5M09uSmwtdlRLT2lmMDNmTHMyNWxuNno0Skh3WFNRWkZ4T1NXRW5LeEF5OURCRTJWbG50V1RPNU4zLUk?oc=5"
-      },
-      {
-       "src": "蕃新聞",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BbDRoenZ3VE0wM3VKNnJ2RFFxQ3psalphcTh0NVJtUnRkZlYyMFVaaW50MFctckJJR3ZoRXc3eFRmbUhXYUt4R1M1c2dkeVhtVGc?oc=5"
       }
      ]
     },
     {
      "tag": "教育部",
-     "text": "大專新生註冊率公告4校未達6成",
-     "detail": "教團籲公告寄存名額，教育部正評估可行性並將修正公幼薪資計算。",
+     "text": "教育部公告大專校院新生註冊率 四校未達6成",
+     "detail": "",
      "links": [
       {
        "src": "教育廣播電台",
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxZV9BRzZJSzhWbmRoTUF2eGFmenoyaGtiLTVERWpXRWxwSHRrSTkycFVpSkc0WXZFRVkzcllRX0JqeThHNU1mS2N5SDNWd1FudGdJcjBtX09kX3ZjNnVyN1haSG1aRTFYb2ZqNkNn?oc=5"
-      },
-      {
-       "src": "中央社 CNA",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzSVBNeFdmOTY2eEZMbHUwYkpxTFk4WWp0aWFEeUhJcWg3eFV3OGVTMnVhRWlGNVgzbGlMdDdVZFpjNy11bWpod3BIY2p6MWYwNG9FOW04YmhLX0dnUFZr?oc=5"
       }
      ]
     },
     {
      "tag": "法務部",
-     "text": "國安案排除國民法官法務部推修法",
-     "detail": "重大犯罪擬排除假釋，司法院持開放但示警爭議；宜監生可可將開賣。",
+     "text": "國安案件要排除國民法官？法務部推修法 司法院持開放態度",
+     "detail": "",
      "links": [
       {
        "src": "報新聞 Mega News",
        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNYWZwYWJXZFV1NDMxRmZpbm5hU0lfd0hFaGpkcUhDa3B1eUh4Ylg1MWcxbGotQTFvNENpTGV0N2NWUkQ4aE5FYkliQ3lJSzYwOXhHemVEclVLdTRLU1BZcUFXRjliY2Q3Y3NVcTZOQ25hWWJJS3FpaGZ6eHNMa0RZUFhiQ2x4ZDBPenhtTkRhOWo4ZWl2c2tzSDRHbVdCTHkzY0t0LUxKemItQXNkSGpTdVBCeFhDRVU5ZUhXWEFuc2dlMm55ejNLVExzbFNtOGZnMnFxN0NHcExScExlS01SeERmYUdiMllzN0JUYkNYMXhqUTBBLUVrWHJBbGJnVDUzZXMxQkRxLWYyRm5jY21iaTVKeFdtNUNqMTJKRlUyUUpRWGtFemVmRnRFTVAtNUhrV1N1THA1RVRZT1F0WXlHckJnak9TbjNhdTZmSm5WbjNFZkNmSEcxenp2ajdFUUhDSHJHeGlocw?oc=5"
-      },
-      {
-       "src": "CTWANT",
-       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xMTAtWjQ2WXM1QWNPbWRoNmlWcUNLV2NWSDBYbmwzN0NwMjYxTnh1dVdFOTkxYlNRc1lWaU5WZEpQbjNJWmFNTnNaaVZ3OWPSAVRBVV95cUxPR1pWN1lBTzZweDNDaVhybmdPVUhOY3prQ21HYi1QeFpMM0xPZGxjMUhfZ3o4eWx4NFN5SzAwOXhNbG43b1RoOEJ6eDltclV5M25xTXo?oc=5"
       }
      ]
     },
     {
      "tag": "經濟部",
-     "text": "經濟部發布2026中小企業白皮書",
-     "detail": "肯定中小企業驅動經濟，政府並力推矽光子國家隊及充電電器抽驗。",
+     "text": "經濟部攜手20大廠佈建矽光子關鍵技術 搶攻國際供應鏈",
+     "detail": "",
      "links": [
       {
-       "src": "CMoney投資網誌",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzBObzBDTXZLQXhpbml1Y1E5TG52YWV5aENOWlRKNUluclF6d25oTTJFY0YzSTd6RjBkeUlBaS1wcWlJVlN1VEJaODJwZjRJU05VOTZDTE9rRnBLNkhyOFBHZGxCTVczbGJmcDhsQ09HbUxMcEpvZHZXT0ZhdldKVFRBNUdra1JlTVlBQThfQm8?oc=5"
-      },
-      {
        "src": "經濟部",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMm5GUmtoXzNvSm5rbWFyWDFBY2lLVC1nYVBqeDVlbVZRclFVeW92anoyTHpGbzJlYzBQU0hpeHlGVmhIeERvbWIxU0hHdTA3SjNHT0Q5ZTlycFZzY2Z6eWNpb0F6MFdjTkFjOGVDSUR1U3A4VVZzeHhGMUNmUXpLMWRjaGRteGNSN0hDTQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ1E3aUI3VV9qT2xJUm4taVEzRW5nRVFtNEFzbjF4czBuT2UwZlJsUFAydmdIQW9WaXhqVDZFM21tU29mczh1X1gzTko1QnRhdDdnVVBTV25sVTN3aUdhWVZqRl9nNU14dHpTZTFaaFhrbmxNWmxCVGttemJQVUpoZ29MSjRIOGwtRTZn?oc=5"
       }
      ]
     },
     {
      "tag": "交通部",
-     "text": "地方交通罰鍰明年起須100%用於道安",
-     "detail": "法規要求半年公開進度；75歲違規肇事換照前亦須自費駕訓。",
+     "text": "交通部重大修法新制！今天全國正式實施「違規重罰36000元」，3 大最新規定一文看",
+     "detail": "",
      "links": [
       {
-       "src": "倡議家",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5maDVLdXNBakNQM29oZDZKUGg5a1hnRTZ6bFNMLTBldUd6TjBiQWYxa3lxRUcxd3lvbTlJSlJpTUZvbkZSbWF5bmRGNkRzd3lreU80OE5tM0tfd2pBY0Qw0gFkQVVfeXFMTldWZkZBeExvcU9rRGxnNm5WMnNrTXJJZ3NhN1ZSSUZ3RkRiWDhqX2pZbzExQi1vOGN5V0JLMHRRTERWVUd5S2hhRjJIaHZlMVVWV2xDMTMyZmh4dG14b25MSHNTSA?oc=5"
-      },
-      {
-       "src": "PeoPo 公民新聞",
-       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xT1htX2syY3hEVXRscHlUZUpYYlg2MmRoWDk0cXA1ZHk1aHN3ME5fVzNMZUVBLUtmOTZRM1VJeDc1bkJPLVVuVw?oc=5"
+       "src": "風傳媒",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xZF9JaDJtX3BveUhDOWZLd3RJMFJHYzJKbC1VdGZfRFBCcGtLakNsSnI0TnBnajRZRWhIYlJSaEMzdVRSUko5MHdWOWxMWEVu?oc=5"
       }
      ]
     },
     {
      "tag": "勞動部",
-     "text": "月薪未達5萬職缺擬禁止寫面議",
-     "detail": "勞動部預告修正就業服務法，明定薪資揭示門檻以保障求職者知情權。",
+     "text": "勞動部預告修正就服法薪資揭示標準 保障求職人知情權並設動態調整機制",
+     "detail": "",
      "links": [
       {
        "src": "勞動部全球資訊網",
        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13WjRDYlBiaFljTEJhUy04VEhBN3pnSG9tRUNoMzkwSm12dkhSTlFGYlo2V214SEcyYWJ1MjFZSDJBYmQ0cTJ5QzJoRk9Sa015aDJjRVhrVUQ2NnpZTkE?oc=5"
-      },
-      {
-       "src": "主流傳媒",
-       "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9KcnFPYXZPYjJGS280cWl3TU5pYi1wM3pyUElTcXpuWk5yeEZnRDgzWjRlbG10YVB1S0pNNA?oc=5"
       }
      ]
     },
     {
      "tag": "農業部",
-     "text": "禁用廚餘養豬元旦上路連3天稽查",
-     "detail": "祭出三大機制嚴查並給予配套；農業部亦規劃加重重大虐獸刑責。",
+     "text": "116年元旦起全國全面禁止廚餘養豬 臺南市已提前完成轉型",
+     "detail": "",
      "links": [
       {
-       "src": "PeoPo 公民新聞",
-       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nT3RqRXR6b1luOTlRM3FHdmgwbnlzd1daZmY4dTg4TVJvME1RcmhRQklCc1ZYd01qX2oxcWdLSVM5d0dVY3ZnRw?oc=5"
-      },
-      {
-       "src": "大紀元",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51dEo3TFhQZnlKeTRjdThPYnBveFZaQ0hhcjBaYzA1VFZzTE5ZV2R5bVM4RENmYXYteVZBaUk2bkJoMjBXRDdpS1BJUnlBU3EwWVhGZDM3UDZxRVFwZ1Fjc0JR0gFnQVVfeXFMTnpDY0hKcHJDUWdnZXhvZlRQdUJPR1hYal9GRE1HOGFROWczbkc2clEyNTc3QUhNZGt2ekNwLUVqNHBnb25mbEVseFNmQzFqeFdYLUg4aEJyOXBLNzk5UWdULThTNFRkQQ?oc=5"
+       "src": "新媒體經紀人",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBreUFQNGFWckZBZlowa0ZoU2JwYzNJTUZ0bDN5dG9LX0VSN3h5U05JUTB6SHpadDdrQm9QUDZ5alQwUDRBNTBvSXlLSVY2cFJQSk5hWENLNzkyVnFoRFhnc2NB?oc=5"
       }
      ]
     },
     {
      "tag": "衛福部",
-     "text": "少子化難靠補貼衛福部政策將轉型",
-     "detail": "全面推動跨層級電子病歷互通；老人福利機構評鑑亦研議跟進改為6年。",
+     "text": "【新聞稿】肯定主治醫師加班費免稅新制， 醫師工會籲衛福部合理認定薪資，讓政策美意真正落實",
+     "detail": "",
      "links": [
       {
-       "src": "XFastest News",
-       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPS2xXbGtic3hHQWowendpbVlCSlV5R0FlTG40Y0piQk4yMkkycDVRY3gwT3JLelZtZGhwQkhhazJKTDVQRGVGQ21rQnJkXzhLT1BxVW1ESHc3eHN5ZUdOUDJyUkVhbmtZVGcwY3ptejZnMkxZYXUzLW9lTDR2U1ExZFNVZzVxX0ZnR0F1VG9WZkQyME5od2lGaFlzVGhCSkExOU9zc2tUelctM1R3cUQ4YkNSc1NaZ0IyZ1BUeEh2NzB1QmdXNng2di1hSmY5R1JFZExlemt6eFlEVDczZjRUbTk4R0VmNXliMmNyVVJRc2ozU3VjMHRWdUwwdlh3UlJwUGxnZWpDTjFENmcxNHdrZkEzR3ItdU5GSDZSNG1iNWdtQ29NQ04zSlVTV3lzby1RbFNFOEFjenZKUFJ6Qng2OFlhWm5xNW0tUGRta3B6YWNoQQ?oc=5"
-      },
-      {
-       "src": "經濟日報",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOVQxX1huVkdwdHRZX0pNUDRIakQ5UFVSdktlbHlfT3EwWmk3bC1VWXBlTHIxd2pOX0VhZUtFT0p1OURudUFybVVsM2w0WEtwWHpKWnhkXzBZd3FCM0pPOU5XNWFNcF9DWWVIakxHekV3T294N2lDcFBhOTJPRkZLStIBX0FVX3lxTFBQQTIzcGxYOFp6RmdsOHpkYll4VHBVS0RneVlVREJFbk81V1I0d2tpekswY0VEZXlQLXpWNHNvZkZ0dE1WcTJ5aHNLSzdoMWhqZWhXbUlJTjViYnR5MHlr?oc=5"
+       "src": "公民行動影音紀錄資料庫",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjMDRObnk0OHBpMWFSNlo0SmpwRFZJWlk0UTFnWVk2RDM2b3RjbmNwM1VHdGFGaFhHWEVtSTdzbkZodU5jWmFXNXUtSEJrUU1uR2xR?oc=5"
       }
      ]
     },
     {
      "tag": "環境部",
-     "text": "環境部規劃明年起補助5成買廚餘機",
-     "detail": "啟動第三期空污防制方案，力拚2030年PM2.5年濃度降至10以下。",
+     "text": "公私協力應對廚餘轉型 攜手業者盛食不剩食 共創永續未來",
+     "detail": "",
      "links": [
       {
-       "src": "Yahoo新聞",
-       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNYVprdEM1akNaNFp6aHA3dm5QZExlYzNYd1NFc2NUc1FFQzV1TTlaQ0l2bnBUQ0Z0cXV4ZWVqUG0tMHp2Sk00MGJJMjJOYnN4cUdxVlFOLTFJVnNfaHo3TkZocmd4ZXFCNHFwSlNXZWpxVFk2SlhGeVE0TkZYLU85aHdCWmxFdnJxeTBKVnd3RHhLdE9MNnRTMGhjQVhMMEVwNkpMdVFLeS1sMDlsajBwbk8ySGZEV29telMweEN6bEtjUllGZTVZbUZDTEhXVnpaSFBjTUVnazQ2amlDRzBtZTFicWhmTjRHNURoRlFmX3ExQy1mSHVJdUxXeFdsRHJMbG9kbVA4SWZYNFZKY1ZsVVVvdmI3c1BQejF4dHA0RUhsMHIxZlBGQ0lRemlVekhFUlBjOFBheDBBSlNaZ2x4b3ZxRkNKSUV4OFh5TzVlbnZmWWs?oc=5"
-      },
-      {
-       "src": "UDN",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wNU1zblpkLUlNNjdKUHJmb3lYeGVnMExmd0FuZDBxQmZocTE2eUZ3MldLZGhJTFdDdjA4ZWRMb3JuRzcwdXNrVTBObkcwLUxW0gFWQVVfeXFMUHVweEZCV2JPZThtLUg5S29IM2U4cnA3ckVJN2EycjQyT3dWLXA2TUlRSnhMTVBHeFRfQjJmZE02Vk8zUkdFMUFGTVkyZHBIM1B2a1Vxdnc?oc=5"
+       "src": "環境部新聞專區",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhTUsyWi1OWWZMSnhKYXNENXpqMmNMYUhEaUZyeEE4UTh0aXNObEgxYVFTbk83RktNMFg4RzE1eFdUMGlIcjFnQjRlOHB3bUJGWjNJUWpFYldIWENxSWJQV0s4SzM?oc=5"
       }
      ]
     },
     {
      "tag": "文化部",
-     "text": "文化幣元旦開領偏鄉指定區加倍送",
-     "detail": "每人發放1200元，離島與偏鄉特定80區再加碼1200點文化平權點數。",
+     "text": "文化幣元旦開領！ 「80區」翻倍拿2400點 6.6萬人受惠",
+     "detail": "",
      "links": [
       {
        "src": "東森電視",
        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSHZSb2U3ZEtKMGx2Q3NBSHp4VFhobDIxN0lHMFdDd05JVXd5YkVPeWwtM2JjX0FhaGxxNG8tN3VlRmpDY25KTVdXTm14eThBZzJjQjNjN2RmUQ?oc=5"
-      },
-      {
-       "src": "Newtalk新聞",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BMXBYY2d1WmthQV92ME5YQU4wMHNZZTgzSUZ0cHprcWk3NXZWbldCbWZwSEZhZzJ3V0FQUjFTSG5uNmstWVN4R0VzR1RSNnZXZnBVemY3ZC1VTUE?oc=5"
       }
      ]
     },
     {
      "tag": "數位發展部",
-     "text": "數發部開放MyData外洩查詢系統",
-     "detail": "針對近46萬筆個資疑慮供民眾查核，資安署並提醒防範LINE惡意檔。",
+     "text": "防範 LINE 流傳不明壓縮檔內藏惡意程式 資安署提出 3 項防護建議提醒民眾提高警覺",
+     "detail": "",
      "links": [
-      {
-       "src": "iThome",
-       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DTnNpTEpvaUtJeVZNcjBhdDhDQnVuNUF6SFZvSVJENWNSMEptaEp2WFNwV0tKQXcyUDRhUGI1WE1nNUZhY3hoNVgwU2FqUQ?oc=5"
-      },
       {
        "src": "moda — 數位發展部",
        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92djdVcTZUSFRrUXhLdzNrcWFsbllCSi1KSlNFNndBcWxobkpOVGJpRGg2UnkzeE0xRjhpWEUwRmlvVGU2WXJnRFM3Wmc2RW9FUTN6NHktWEJ6UQ?oc=5"
@@ -939,13 +749,9 @@
     },
     {
      "tag": "國科會",
-     "text": "國科會率70家台灣新創進軍CES",
-     "detail": "主打AI驅動金融與製造創新；成大4位講座教授則榮獲傑出特約研究員。",
+     "text": "TTA 攜 70 家新創進軍 CES AI 驅動金融與製造創新",
+     "detail": "",
      "links": [
-      {
-       "src": "國立成功大學 National Cheng Kung University",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QdGNtNkN6ZWUwd3RtZkZXMVFfMlZucmJ4ZGtUUWt0RHdlaWgxUzN5ZHNxRUtrSllIUklGdHFpVFBNZXBGMjZRSmZFM3ltZ0xfUjlLVTdRNnlpSGlzVS05ZWRocndSc09Tb2NydTRQdw?oc=5"
-      },
       {
        "src": "CIO Taiwan",
        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE04TW9KeFVGVm16VnVvT3FSRVMwMzlUSWxGTkNzNHpEc2x5TjQ4OGdEQzNKVFhwclZJUlVzQXAxa1B2b2Ex?oc=5"
@@ -954,61 +760,45 @@
     },
     {
      "tag": "金管會",
-     "text": "金管會推動全齡金融與退休保障",
-     "detail": "納入失智險理賠提醒及婦嬰權益，並要求外商銀行帳管費落實公平待客。",
+     "text": "鋐寶科技:公告金融監督管理委員會核准停止本公司有價證券公開發行",
+     "detail": "",
      "links": [
       {
-       "src": "udn",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vcm9JY0w5NVFtUlN2X0x4enFHNWhoVk5OZ0VISi0tNHlFSW1UeG1URGVKX1BRYU5JZWl0WXUyYU5UaG1qRnY3T28zNXNJMVMw0gFWQVVfeXFMTnZkN0NiS0hwWmZqU2hTWEtvYVpHM3JqYUN6MDltTmVVdTJYQWxnbUxYek83SHJTZldaRkJLdHlKenROcXd0amNCb0NGd21SSUJkV3lOR2c?oc=5"
-      },
-      {
-       "src": "民報",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82eV9IalVmM2JVX1NlWUk4UmlZcGJlMmpPSlIzclNqaE82Ykk3NU5LSFplSHM5Vk81cFFBY29NYUhGRVhoVF9mT0NMRTdDQUFyZlNUQmI0YjE5NHpXenlBMmk2Y2U?oc=5"
+       "src": "鉅亨網",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ENXdveDlySVM4TmlqS25YbUdIdzJZZ19QalJFZTJ5VTRRNE9rNDJNUVEzZzRDbXZBUmlZWUtwa0NBcUtIWFJEY3BLd210R1k?oc=5"
       }
      ]
     },
     {
      "tag": "國發會",
-     "text": "景氣燈號連12紅創史上最長紀錄",
-     "detail": "國發會預估明年經濟成長溫和穩健；百億生醫基金預計明年首季收案。",
+     "text": "公民提案「兩蔣遺體火化並安葬」 連署達標- 政治新聞",
+     "detail": "",
      "links": [
       {
-       "src": "工商時報",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OclQwMmFodW54QnpSbDNEVEVqMDlOZ290N1ZUdGQxOTYySUtOUTNVZ3ZVcWo3azZtS19fYVI0Vkw2cnNnTHNCRktYRkNDVmE0U3FTTFlDbWhKV2dQWHhz?oc=5"
-      },
-      {
-       "src": "UDN",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwVndfdkpzX2xvZXBsakxDWnBWNlFJWHdPNS1yX1U3aUhLTzN5WXNfdU42Zm4xQ1JnZWhrc1JlaC1DbHA3cjc0LVVJbmlBTEpD0gFWQVVfeXFMUDFCZFRwQzB0N2FLS1g3YXFMbFQwR2w1LVhCSV9OWUNIc3hYSlNCSHJsd0JYejM1NnMzRVpMN1hkVDd1Z05fV21hWlFkRjlCdUoxZmxhQ3c?oc=5"
+       "src": "PChome Online 新聞",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMXBRRjkwLUU4Q3o0TlBFdVBhTjc0MUdsWWlyTzJjVG82T2w3VEZUVnRWVnViSEtfWHcxQWdMRXkxNDRBcGZDMkFWV0lyU1pncWFSRXdrS2pCWVctU2JwbEJIeVdESGlDY1JBTEZVdFRaaFJKcjZKQ3E3eEJyMlV5Qk1ZRXVKVm1FRnUtbw?oc=5"
       }
      ]
     },
     {
      "tag": "陸委會",
-     "text": "統促黨辦和平論壇陸委會將查違法",
-     "detail": "陸委會批統促黨幫派化運作；針對ECFA早收貨品占對陸出口降至11.7%。",
+     "text": "陸明年續行ECFA 陸委會：早收貨品占對陸總出口降至11.7%",
+     "detail": "",
      "links": [
       {
        "src": "UDN",
        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPR3g0emd4Tnl6c2Z1NVFVSUdUTWN6ZEw5Qzk2Y2pUVUotWEdQTzBoNHNUa1ptMXZjcW51eDZfZUhGZVJEWEdOQkFZSVlEVE9N0gFWQVVfeXFMTVl6UDdyTmJvYUNmSDFNRlREQkYyTjdpN1k4YjRwRVVUSE9FRWJLSDBnUThCRDdhYU1GOGUza3hoelRLU21TeTBjRVVRcE5Vd1pCdS1aY2c?oc=5"
-      },
-      {
-       "src": "LINE TODAY",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51QVZnWWh4Q1l4MG16dkpCZEVlTFJZRHdoWTBxUHI4YTRnMFFmeVBoWHhHdzVZTlYxNDJzd0VwaFMtSmRSa1pUZGtqUS1YUzNIQnhRbHl3?oc=5"
       }
      ]
     },
     {
      "tag": "運動部",
-     "text": "運動部揮汗有禮活動將於元月中開跑",
-     "detail": "推動運動每週領50元獎勵；並攜手南加大推7週海外研習培育教練。",
+     "text": "2027揮汗有禮1/18開跑！每週領50元、運動任務、兌換攻略一次看－商周頭條｜商周",
+     "detail": "",
      "links": [
       {
        "src": "商業周刊",
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJRklPblNjVEQ5MFBWSFowUlFvREI3NFlscEdqeHE4QXBkRkJQVDJwOVJFYWU2YVhqRWE2eUxab01ULW4tb1ZLRjdvSmtEUkgtTm9YVkZiLXU4MFVudWtjUFVB?oc=5"
-      },
-      {
-       "src": "Yahoo運動",
-       "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxQWUFpbnI0Uk1TV1B2MUhYVmM5X0lLN2VTNklVWEZtdzhOYlUydmdZc0VWZlVOOVc0OVBSTVFPYVJqZEw0V08zQmZ3LUU4RWxuU25DTlV1Y1pLWC10Slo4TFZZa3ZPTGQyNnFqd3hyR3VzbEFhRTN6SllLdDZuOFBtUVk2eEp3Y1Z6U0x6Vm54QVVWWlNPMUJqeTVHYmpNWDRRUkM3LUxaR09iVGg3S3ktRGFEbERwRVloekcxNVBHRFdJWmx3eG1BUEFsaHVQQ29lYS03MTgyeU14S2lFdGNwSXZaWlVQUXpsTE91YzNlOHFOMVRRWHRGUnFrc1JqblFNMWdQRFpoZjZuRXkxdHN1NVNGLS1VcElKMVJPODJidkFneDlWeUxwNDBIZDhfWTVTQ0xpVV9pNzdUYkFJWk14X1ZMaWdhX09IVG0xQXJxdkE2UmVZeENNYjU0MjJwMHNsMjY5WWRuMkVuRl9BX05QdF9Gdmh2WEl3WDBlb1k1UHQtZ1JDdzRjWlg3WVgtV0tZems2QUtfVmI3eGlRY2htUmcxTGc?oc=5"
       }
      ]
     }
@@ -1020,165 +810,133 @@
    "items": [
     {
      "tag": "哲學",
-     "text": "哲學家普蘭丁格辭世享耆壽94歲",
-     "detail": "一生致力於論證相信上帝具理性基礎，為基督徒哲學界代表人物。",
+     "text": "台灣教牧心理研究院 - 2027年上半年重要活動訊息暨春季班招生公告",
+     "detail": "",
      "links": [
       {
-       "src": "基督日報",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WeDNrY3g5b2Z6Q1JkUjVSVlgtaERYdHBSYU15UlJJZXF3Z2xTb0ZzVzJ3d1pPNHRZSGhIbWlueVV2N1lBOGp2RDNoVXZXZ21FbjMyY3pJUmJUZw?oc=5"
+       "src": "基督教論壇報",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtTWc4dy1rek9nc0NSY2ZxLXRhbzZvUnlwYVU2bGFfSUFocGRHZXlqTnZVVTl6aWpPdmZDMUJvdDA3cWVtd0JNeGNabDRrZVQ0dzJpUUlKQndnQUkzeXNpQ1pVNkFPV0RnNlE?oc=5"
       }
      ]
     },
     {
      "tag": "文學",
-     "text": "澳洲作家涉用AI寫作遭刊物撤稿",
-     "detail": "因作品真實性引發強烈質疑，兩篇投稿小說遭到相關刊物撤下處置。",
+     "text": "書籍講座、作家對談: 台北國際書展",
+     "detail": "",
      "links": [
       {
-       "src": "大紀元",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiRDNZWXBzNWh5RlRCZUdqTVhfY2ZZaGUyZVBCYUVpNkN6Q1d1WGh3dnJKNHV6N0ZEbWR6WGlmbm5wWFRhUzVEQjhiV0RlQWZTWmhNSmsweHN5NTdsVlgxbjhn0gFnQVVfeXFMTWZfTWJ4Wngxb3hUWTQ4NXpWbG9XdGxEMHM2VHlIT3c4bEZTVzVpa3FfaGxNLXNaZnR2NllNb3JWdU5JdVpiNWR4Q3pGN1d6T214NlNZajhuZ09ISVZDOWJJVWR5eGlwMA?oc=5"
+       "src": "Goethe-Institut",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83c3ZoOHJsNlhPRnFuZUo1WFJJVUpFUzI4UE5faUtqRlVQeF9lb1JSMWJ5WHRJUGRGb0dNVVRPUW1OeG5QNkN5dXRzalMyLXkzTDRCZ0lTV1JwcC1NWWhVdlM4TG9jbURs?oc=5"
       }
      ]
     },
     {
      "tag": "藝術",
-     "text": "國美館公布2027展覽迎接臺展百年",
-     "detail": "規劃從台灣本土美術史接軌國際藝術新浪潮，梳理百年代表性創作。",
+     "text": "【藝術文化】國美館2027重要展覽公布 台展百年、杉本博司、故宮合作受矚目",
+     "detail": "",
      "links": [
       {
-       "src": "非池中藝術網",
-       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE15UjhMQ2FCalpVeEwxenhVT1RXODB3T1M3dFFMamVzVVBVam54cTg1Y05BQVluZUpRdHNjYzRNR2tMT2tpSENn?oc=5"
+       "src": "自由藝文網",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qYkVMRDNfelZ0aFBqOXczQk5ndTFRemJDWWlldXUtSnRub1ZmcDJTUERPcE5vVEdPZlF2Qy05NWxyUmh0c0o0QXVQc1huY1hGdmUyOG5jQdIBXEFVX3lxTE4tRWdPTzNsRV8xUzVDWnFlNFNwTkhTd3VhY0FCelFiWDFZal9INy1obTZvNkNfcnZDeVRvWFNNYW1hckF2U1BqNlRVczJRV3Nha2ItdVhCQktCY0Qt?oc=5"
       }
      ]
     },
     {
      "tag": "社會學",
-     "text": "亞大主管獲首屆台灣傑出永續教育獎",
-     "detail": "全國大專組30席中亞大雙副永續長占2席；學者亦探討布赫迪厄品味階級。",
+     "text": "從地方故事到創新行動 中山大學社創潮研討會匯聚跨域觀點",
+     "detail": "",
      "links": [
       {
-       "src": "VERSE雜誌",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTkZwTEJBQjd5eHJhVHQ1X2Jaa2VDb1FRVVdvVEhaUVJldklTa2l6d01OSjNHaUZISEwwbUs1QTZYeGNDbzdoTlRBYmxaVUlXbi1PZXZvOEMydl9saVg1V3lXZ0lHVi1VdHBIeQ?oc=5"
-      },
-      {
-       "src": "亞洲大學",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pTi1qOVVxT0tiYklDdUhzVW9ET0lNbkFmem5qQjY3Ynk3WGpzX2hlenk1Yl9vWDA1cm55UzdrOVNja29jRDZTMU8zU1ZuVEVSMTdMTmd6N1R5dFZ4UjNXZFNQUDVkdU5ZNkFJ?oc=5"
+       "src": "中山新聞網",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tT2ZMbXhuVjk3ZmlYMjNOeGdPVDl4UG9ENV9lNmpkd0tyd0piWDU2a2IwQnNraTJuVjRoanQ0ZkJCVlRtOUVRbWJFZHRQTGc4aWN4S0VIVk5zVVVsemg3VEZyQVZCb0dBdHZMZnRlNGdmZw?oc=5"
       }
      ]
     },
     {
      "tag": "經濟學",
-     "text": "知名經濟學家馬凱辭世享壽83歲",
-     "detail": "馬凱長年倡導慈悲資本主義並曾任報社總主筆，橫跨學界與媒體界。",
+     "text": "從2026 年諾貝爾經濟學獎主張 探討當今經濟發展迷失",
+     "detail": "",
      "links": [
       {
-       "src": "LINE TODAY",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DZ2JCYmVpcF9mREYxWS1pblMweGh2dU14QUgwTFZMX29ZbllTblU3aXM0VUJ6MHd1UlplUFBheWtVdC00em9OMVZfQS1NbVo0b1puYlZB?oc=5"
-      },
-      {
-       "src": "CMoney投資網誌",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWU9fSHVDNGprOTdrYUtrUWFqWkJlbGplY0hmanh2cTVtZUlnTlpodGEycDRhUkJHdXpvb1VEMmpHX1NiVXVHcUtPYnozaDd3b1NPMkp0Yy03ZkkxQVlxb0JYZkdKbXZlbkpVRF9RcnVMUFlYTEs4WGtqaFN4UzVFcEd3?oc=5"
+       "src": "Rti 中央廣播電臺",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PWDlRb29pRVBrTXotMm5jNXg3bnBMa21HTkNLMG53OUgtZjMwZzBxSUVnSUtBN2J4anJUSHNza3ZtMVBNNFVEWkhXRDFZVjFWYUpiemlBa0xXSmI4dUxVNg?oc=5"
       }
      ]
     },
     {
      "tag": "心理學",
-     "text": "心理學研究：想像未來的自己助促動力",
-     "detail": "研究顯示想像未來能提升存錢與運動落實率；學者亦倡導激發員工能動性。",
+     "text": "新年新希望不再半途而廢心理學研究揭成功關鍵| 新趨勢",
+     "detail": "",
      "links": [
       {
-       "src": "Harper's BAZAAR",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5acHdHV0hqNDBjYnJ6WUlUQURNV2cxYnhCV0Z0RlJacGNaU2lleGZsbkhwSktLZmxoRzhzeVhfcjk3TnNFS1FLazNRcm5JX0JmLS1YMGtHWEpsLUgzcTlaVW93ZEdTNklPMDJvTURTMnVMNW1zV09IRGhFd3dzdw?oc=5"
-      },
-      {
-       "src": "哈佛商業評論繁體中文版",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUkJfbUpuNGJuLVBaY3lOcUlBX040dC1GaFFyU3NLOVdSTVB5d01WMWxBTEk5a21jMC1NbER4eG5GSkd3bDB5aEd1MWdjZU9VOHBLNmx1YXlTYkdLZDdaMFN3OVJKdjBaQzhPUVhLel9LSm1EbHBZcS15OWVmWnF1UGZnbm5yRDVRYzhvVmtkb1h4emNBRUJxa3lqT1hxZG10azJvX2hiVThycXdJUDRGQkdEYlUyX0phTG9DQzkxZzJjS1o2eHowSTROcXpGUQ?oc=5"
+       "src": "newsworld.com.tw",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hWWkzSjhMVVVIamJiTWFaSl9Ld1Ffbmxqcmc1UHd1b0puXzNDMVAyM0F3ZzdQYWNLd3EyZXpZUDhQT01XOXhBXzl5aWM4b2pQTk91ZFdvcmJYQQ?oc=5"
       }
      ]
     },
     {
      "tag": "法律",
-     "text": "憲判8號確立收養兒少強制媒合",
-     "detail": "針對憲判8號能否變更，相關人士指出在特殊狀況下皆仍有其可能。",
+     "text": "翁曉玲批大法官住天龍國 護官員說謊",
+     "detail": "",
      "links": [
       {
-       "src": "自由評論網",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUQ3Y5dVE5ekZuTzItOFdPcHZVU3lRRDdYaGxBaTUzbGxyUU5vMkpnS2FVLWlUMzgtMXZKMEtjTWJEbVAyT0dSNXhGeVJBYmpySkJfZkJwQ3hUYzR3N3hJVjBn0gFnQVVfeXFMTVVrdHN0TVFuMWNpZkQ4SVFCOXV5OHo4N1liTjVhLVczS2ZxQkJUcGx4blA5X1ZnbkM3aW5hZ3VJbndWZ0Z5emY3cEs4aFIxWlRzSEZYRkdDT3NIYm9uV0dCU3o5eG5KYw?oc=5"
-      },
-      {
-       "src": "蕃新聞",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91anFpbFd2Tk1lZ0ZDNlpUM3I5bFNZLS14cnhkZ3Izb2dWRExmTjJ6TFBPVUxiNENpTlFOZjF4bWtvaE9WSlVNVGxBa200b3QtNVE?oc=5"
+       "src": "UDN",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nSTFoNENCM2RrUDhGZEhpNktjU2V4a2Q4UFBKM1ZIRERaUVBydDhIU3E4NVpXQ3NkUGVNaTZkQ2doUG8tQWpuQ3B0WkhLTlEySGQxMnBR0gFWQVVfeXFMTmdJMWg0Q0IzZGtQOEZkSGk2S2NTZXhrZDhQUEozVkhERFpRUHJ0OEhTcTg1WldDc2RQZU1pNmRDZ2hQby1Bam5DcHRaSEtOUTJIZDEycFE?oc=5"
       }
      ]
     },
     {
      "tag": "數學",
-     "text": "AI或已局部解開數學大統一理論",
-     "detail": "AI協助破解重大數學謎團，但其複雜證明目前尚無人類能夠完全理解。",
+     "text": "Math’s ‘grand unified theory’ may be partly solved thanks to AI",
+     "detail": "",
      "links": [
       {
        "src": "Scientific American",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanZPZnRSdzdZWGNXVk9oMlJJLXpWeUlWVlFkQ2tGdlVuSldUajlEa3ZMeEVpdmhFV0V0bVhuLTAyNGEyV1pyUG93OXFLSWd1THdXQmxKV0RIN2NJYzRTd3l6OElxREpwcVJMTTFFSi1Lc0Fha0lkNENRVnlnMnpVQjc1T1FKbXRiMUYxdG5yNm5YNlNJako4?oc=5"
-      },
-      {
-       "src": "Science Daily",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tcGIyRUJ3OWwtamszUk13YUkzNlBxcl9zZnZIampzYzhJSUw1aElkRE1yczUtRldEUTZfeHhKc0xyN2ZrdUhDWUJXZHVJWlpEU0xJVjlXWXMzX0c0YkZxd1VfT3lUWUVuUU9UZVBfcw?oc=5"
       }
      ]
     },
     {
      "tag": "物理學",
-     "text": "歐洲核子研究組織發現量子躍遷跡象",
-     "detail": "科學家尋得長年探尋的量子躍遷可能跡象；加州大學聖地牙哥分校獲注資。",
+     "text": "How Scientists Turned a Fish into a Laser",
+     "detail": "",
      "links": [
       {
-       "src": "UC San Diego Today",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3BpUVVaLXA4cFV5RWZHdV9pcktGUlRPR053SE1qbmVhTVhLZ0h5Ql8xRHBSWTczZmNiY1p2QzRJT3Fsbm52WERLdkFhbVZRSGVPRUZXMmF0dFZ4dENnMEpQLVY4TVhwRnZwVjhGemxUeHdrNUFFbFV6eVVGaE1rSzRweHZIb1VqdERPWmZWbXotWDRIZk81MlVJUVFQTzg?oc=5"
-      },
-      {
-       "src": "Sci.News",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTa3Q2d3oyeTBwcENKdVVHcXpvMWxzc3draGdHRnVCeEpkdGF4bm8xMXhuOFhaNklHQU9NVUY1NjBGekRGblRHSHZybHhlQjhFdmRwMmdqWVY2TVRuWXgw?oc=5"
+       "src": "Nautilus | Science Connected",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVb2RxUWg3YWxsNWVjSXZwWElYN2FYZGY2Rmkzd2F1WW1tZXV5a05uNmprcTZYWWdHckN2TmU1by1jVXFqand6SDk5REVIbUZHbkVLc1EwT3pHZy1fNmU5QXEzelo1N2hWVVZGX08yT2hYX29vYkVr?oc=5"
       }
      ]
     },
     {
      "tag": "生物學",
-     "text": "造血幹細胞新發現助益童血液病研究",
-     "detail": "新成果提供疾病新見解；Anthropic亦注資億元驗證AI發現成果。",
+     "text": "PopLDdecay2 Speeds Genome-Scale Linkage Analysis with Less Memory",
+     "detail": "",
      "links": [
       {
-       "src": "UC San Diego Today",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGRmTHJDMEtELUNGVEEzQTAxTHlSN3JBTlFENnFmaHJXcTZ3b2xhRGlYaF9RUkJfOVhFaWhONkZXaGJHMkNldl93cjdqZUxaVFp0eXVxeEVDN1lEQUlGa1Myd1BDcU1yNTFTUS01UzJBN3BFVGJ6TkEybHdSeFNHQ3RPdlBXdldDS1BBNXFkbG9MVVdNbWdCM0xZMUdRZXY1VjFEZi1rOA?oc=5"
-      },
-      {
-       "src": "Smithsonian Magazine",
-       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2wwWlc0T2dhemYzUXctdUlURS0tcVRvMG16c0o5TkhHTzM2ckJjaDFJeVdIZ19ieHpTX1ZXTC1VYTdtZWxQc25BTTdoUlI4Nlp2alJRZlJzM2pob0ZRYjFqb1JQaUllcW1sSW5lSnUzRnc2TXBvQkxMZ3poNG81am45MnV4dUV3Nm01UkRsVXVxLUUtd1YwSnNoVWRaYU40UVZHWkctSTFxMG9sUHVCeloyZ0gxSE5MLTNNeUdPc28yZ3BDbjV3ampTWi1HRUR5M2NzRkhtZTF1OWNpRXhjLVgwcnhzc2FJY2RSaGt0bVQ1NTh6MFUyMTM0WVA3RXlGWjRIYnliVQ?oc=5"
+       "src": "Bioengineer.org",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYXY2NWRmX243Q205OHlXTGlObXlSbFQtWFdfQTJ0WWJOekVXQWx6VEZ3NW16Tk11ekF6SVd5VHJRMnlCSFNRRWJ1aUxCUEZxejhvbGEtaG5INkNOaGVHYXoyck1mQ3hTMTFmY2o1RngwazVabklZNW9NR2NmNTB1Zk96Z19KOVZrVnlCWk5QWmtDcVVX?oc=5"
       }
      ]
     },
     {
      "tag": "工程",
-     "text": "KAIST研發拉伸3倍仍導電之水凝膠",
-     "detail": "該有機水凝膠適用於金聯電極並可真空製程，大幅突破電極拉伸性能。",
+     "text": "Semiconductor Engineering’s Top Tech Videos",
+     "detail": "",
      "links": [
       {
-       "src": "EurekAlert!",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VT2lfNTMxcmZOS29WTkRLazlHS2twa1JxLUlDY2tOOTdUaHBrS3k4UzdQOGdaZFZvMUZOUENoR2t6OTRjTW9QUHNrUHpoQWpKbEt1RmZjVnlKUUI0?oc=5"
+       "src": "Semiconductor Engineering",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoSjQ2Q1ZNcTNzaERHZ3NnUGxzc1F6WS1IVzBYTnJWdFMtUnBqT3VDckIycGFwM0lUZXAyNG9jRktUSE13ZmNqRW1ERnZSdWc2dWJZVVh5MHFhbmRVMWJKM1ZaOVdDdHFmUWtyRV9jVFlrWEdZ?oc=5"
       }
      ]
     },
     {
      "tag": "醫學",
-     "text": "美FDA擬近40年來首度大修試驗規則",
-     "detail": "法規亦賦予生物相似藥互換地位，Clene漸凍人療法同時獲FDA核准。",
+     "text": "Eight Years After SPRINT-MS, Follow-up Information Was Obtained for 64.3%",
+     "detail": "",
      "links": [
       {
-       "src": "Cecil Daily",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2hSd3Exb0p5NFdxdmhfbkpqNEhHaGhnVHY0UUQ1Z0dRa3dObHdlMkMyWEVpUndRWUhpQWhLaWNxNG9Ra2lRQVc4NkI1WlFmVmlJV2l4ZG1DVjBQR3BaNUxJQzZ3bmtLWktFR0xvZTBoQ1FRaVJ1dWszSG9OaFo3TWFnMWlxOFloTFRqVlFJZmtDWFpDUVNLSkRBWFp2RzU4MFI2U25qVEFmWF8yOHNwUU9ySUdieWdtMExsbkFKMUY5VlAtek5EQ3ppV2NWdWRDUEhjM1gzYw?oc=5"
-      },
-      {
-       "src": "Blavity News",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHYtUWhiUmVhbVoyb3VFVDg2SXJPZkM1cTE3REt6MmVERzAyclJncmd5X0FYSW1TSWNrbXdLeDIxcG9za25MT0tGVXVTTUlKRnU4cmlCS0ZvcHpHcTRHMFBoWmNybGZSUm9QRDBtNkR5eV85Z1YzeFFpejFYcGtkOGRiZ21hVGh4RkduQg?oc=5"
+       "src": "Bioengineer.org",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSEdPbEhGbFFRRDQ1eHBCZVlrZEEwNktCektUUFVZZjhhbk5EaG1uTjFyVGJraFVzUWU2YU91TDRZZVQ0M0dMWUg4WkV1M1B5Y3FFeG5lREZrdmZNN3ZuYjdHYlMtTUNyWV9lb0d5QkQyV2h4R3ctSTM4NjlBSWY2cjQxbFd3R1FidW96YjBFOUk0Z21mMGZnakFYa2Q?oc=5"
       }
      ]
     }
@@ -1237,15 +995,15 @@
    "t": "行政院院會（每週四上午）"
   }
  ],
- "source_count": 359,
+ "source_count": 350,
  "ai": true,
- "ai_dir": true,
+ "ai_dir": false,
  "version": "v7-單頁三次更新",
  "overview": [
-  "【國際】專家爆料川普稱中共若侵台美因距離過遠難以協助，賴清德指台海和平關乎全球；美評估對伊軍事行動，並突襲古巴引發古巴與北京抗議。俄烏在美斡旋下完成大規模換俘，台法首度攜手人道援烏，土耳其調整部署盼重返F-35計畫。",
-  "【台灣中央】行政院召開道安會報設定降低行人死亡目標，雙北列席爭取公車月票補助。立法院排審假釋門檻及人工生殖法納代孕，朝野激辯無共識；財委會初審通過國安基金增至1兆。部會推動月薪未達5萬禁寫面議，並公布早收外銷比重降至11.7%。",
-  "【各縣市】雙北聚焦道安成效與首長爭取補助；桃園工廠營收破5兆創全台第一，台中祭出廚餘機最高6成補助，台南爭取機場擴建。高雄因計程車運費微調引發運將抗議，宜蘭林姿妙抗告遭駁回續押，基隆力拚災後復原，竹市則著手因應垃圾大增問題。",
-  "【學術】哲學家普蘭丁格與經濟學家馬凱辭世。文學界傳作家涉用AI遭撤稿；科研重大突破包含AI局部解開數學大統一理論、歐洲核子研究組織發現量子躍遷跡象、韓國研發高拉伸導電水凝膠，以及美FDA擬近40年來首度大修臨床試驗規則。"
+  "【國際】川普簽署豪豬法案加速對台軍售，並研議對伊朗動武與警告古巴；烏俄第二次停火協議生效。美媒估台灣晶片斷供將使美GDP減6.6%。金正恩發表演說對川普表達好感。聯合國秘書長古特雷斯告別總部，英國首相擬於G20峰會譴責俄國。",
+  "【台灣中央】卓榮泰定下明年行人死亡降三成目標。立法院三讀通過病人自主權利法修法，但人工生殖法因代理孕母條文審查卡關。蔣萬安出席行政院會爭取雙北月票補助。經濟部攜手大廠佈建矽光子技術，農業部宣示116年元旦起全面禁止廚餘養豬。",
+  "【各縣市】地方政壇動態頻頻，桃園市公布饒慶鈴新工作，連江縣由陳明傑出任副縣長，苗栗縣長鍾東錦宣布捐出補助款做公益。基隆市首批電動公車正式上路，臺南市則宣布明年起調高每里發展經費至15萬元。屏東縣因應連假冷氣團提醒農漁民防寒。",
+  "【學術】數學領域藉由AI協助部分解答「大一統理論」；物理學發表將魚轉化為雷射的研究；生物學推出加速基因組分析的PopLDdecay2。國內學術界則有中山大學舉辦社創潮研討會，國美館公布2027年重大展覽，以及經濟學與心理學針對發展和新年目標的探討。"
  ],
- "model": "gemini-3.8-flash"
+ "model": "gemini-3.6-flash"
 }
